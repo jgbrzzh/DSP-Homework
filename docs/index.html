@@ -1722,7 +1722,7 @@
       <p><strong>做题必备知识</strong>　把卷积写成求和并标明可以交换求和的条件，如有限支撑或绝对收敛。</p>
       </blockquote>
       <p>结合律展开为
-      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mo>∑</mo><mi>k</mi></msub><msub><mo>∑</mo><mi>m</mi></msub><mi>x</mi><mrow><mo stretchy="true" form="prefix">[</mo><mi>k</mi><mo stretchy="true" form="postfix">]</mo></mrow><mi>h</mi><mrow><mo stretchy="true" form="prefix">[</mo><mi>m</mi><mo stretchy="true" form="postfix">]</mo></mrow><mi>w</mi><mrow><mo stretchy="true" form="prefix">[</mo><mi>n</mi><mo>−</mo><mi>k</mi><mo>−</mo><mi>m</mi><mo stretchy="true" form="postfix">]</mo></mrow></mrow><annotation encoding="application/x-tex">\sum_k\sum_m x[k]h[m]w[n-k-m]</annotation></semantics></math>，改变分组。分配律逐项拆和，必要时再用卷积交换律将
+      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mo>∑</mo><mi>k</mi></msub><msub><mo>∑</mo><mi>m</mi></msub><mi>x</mi><mrow><mo stretchy="true" form="prefix">[</mo><mi>k</mi><mo stretchy="true" form="postfix">]</mo></mrow><mi>y</mi><mrow><mo stretchy="true" form="prefix">[</mo><mi>m</mi><mo stretchy="true" form="postfix">]</mo></mrow><mi>w</mi><mrow><mo stretchy="true" form="prefix">[</mo><mi>n</mi><mo>−</mo><mi>k</mi><mo>−</mo><mi>m</mi><mo stretchy="true" form="postfix">]</mo></mrow></mrow><annotation encoding="application/x-tex">\sum_k\sum_m x[k]y[m]w[n-k-m]</annotation></semantics></math>，改变分组。分配律逐项拆和，必要时再用卷积交换律将
       <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>*</mo><mi>w</mi></mrow><annotation encoding="application/x-tex">x*w</annotation></semantics></math>
       写成
       <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>w</mi><mo>*</mo><mi>x</mi></mrow><annotation encoding="application/x-tex">w*x</annotation></semantics></math>。</p>
@@ -2772,7 +2772,10 @@
       rad/s 等于 2 kHz。恢复原时标要取
       <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>T</mi><mn>2</mn></msub><mo>=</mo><mi>M</mi><msub><mi>T</mi><mn>1</mn></msub></mrow><annotation encoding="application/x-tex">T_2=MT_1</annotation></semantics></math>；再由奈奎斯特条件得
       <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>M</mi><msub><mi>T</mi><mn>1</mn></msub><mo>≤</mo><mn>1</mn><mi>/</mi><mn>4000</mn></mrow><annotation encoding="application/x-tex">MT_1\le1/4000</annotation></semantics></math>
-      s。前级 30 kHz 时，整数抽取倍数最大取 7。</p>
+      s。等号要求最高频率处无会引起歧义的谱线；若允许端点为任意初相的正弦，须用严格小于号。前级
+      30 kHz 时，两种口径下最大整数
+      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>M</mi><annotation encoding="application/x-tex">M</annotation></semantics></math>
+      都是 7。</p>
       </section>
       <section id="exercise-2-8" class="level3">
       <h3>【课后题】2.8 · 对单边衰减指数直接抽取或插零</h3>
@@ -4123,7 +4126,11 @@
       <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>z</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">z=1</annotation></semantics></math>
       有极点。截断后用有限几何和，注意约掉公因子。</p>
       </blockquote>
-      <p>截断后的零点是除 1 外的
+      <p>原序列
+      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>u</mi><mrow><mo stretchy="true" form="prefix">[</mo><mi>n</mi><mo stretchy="true" form="postfix">]</mo></mrow></mrow><annotation encoding="application/x-tex">u[n]</annotation></semantics></math>
+      的
+      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>X</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>z</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>z</mi><mi>/</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>z</mi><mo>−</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">X(z)=z/(z-1)</annotation></semantics></math>
+      在原点有零点、在 1 有极点。截断后的零点是除 1 外的
       <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>N</mi><annotation encoding="application/x-tex">N</annotation></semantics></math>
       次单位根，原点有
       <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">N-1</annotation></semantics></math>
@@ -4442,8 +4449,16 @@
       <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>M</mi><annotation encoding="application/x-tex">M</annotation></semantics></math>
       点 DFT，最后逐点乘
       <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msubsup><mi>z</mi><mi>k</mi><mrow><mo form="prefix">−</mo><msub><mi>n</mi><mn>0</mn></msub></mrow></msubsup><annotation encoding="application/x-tex">z_k^{-n_0}</annotation></semantics></math>。对
-      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>M</mi><mo>=</mo><mi>N</mi><mo>,</mo><mi>r</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">M=N,r=1</annotation></semantics></math>，直接将序列乘相位斜坡再做
-      FFT。</p>
+      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>M</mi><mo>=</mo><mi>N</mi><mo>,</mo><mi>r</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">M=N,r=1</annotation></semantics></math>，无需折叠。将从
+      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>n</mi><mn>0</mn></msub><annotation encoding="application/x-tex">n_0</annotation></semantics></math>
+      起取出的
+      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>N</mi><annotation encoding="application/x-tex">N</annotation></semantics></math>
+      点乘
+      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>e</mi><mrow><mo form="prefix">−</mo><mi>j</mi><mi>θ</mi><mi>m</mi></mrow></msup><annotation encoding="application/x-tex">e^{-j\theta m}</annotation></semantics></math>
+      再做 FFT，仍要逐点乘
+      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>e</mi><mrow><mo form="prefix">−</mo><mi>j</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>θ</mi><mo>+</mo><mn>2</mn><mi>π</mi><mi>k</mi><mi>/</mi><mi>N</mi><mo stretchy="true" form="postfix">)</mo></mrow><msub><mi>n</mi><mn>0</mn></msub></mrow></msup><annotation encoding="application/x-tex">e^{-j(\theta+2\pi k/N)n_0}</annotation></semantics></math>；只有
+      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>n</mi><mn>0</mn></msub><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">n_0=0</annotation></semantics></math>
+      时该项才可直接省略。</p>
       </section>
       <section id="exercise-3-31" class="level3">
       <h3>【课后题】3.31 · 一次 N 点 IDFT 恢复 2N 点实序列</h3>
@@ -4495,10 +4510,20 @@
       写成
       <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>R</mi><mn>5</mn></msub><mrow><mo stretchy="true" form="prefix">[</mo><mi>n</mi><mo stretchy="true" form="postfix">]</mo></mrow><mo>−</mo><msub><mi>R</mi><mn>5</mn></msub><mrow><mo stretchy="true" form="prefix">[</mo><mi>n</mi><mo>−</mo><mn>5</mn><mo stretchy="true" form="postfix">]</mo></mrow></mrow><annotation encoding="application/x-tex">R_5[n]-R_5[n-5]</annotation></semantics></math>。</p>
       </blockquote>
-      <p>若按题面星号做线性卷积，先画
-      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>R</mi><mn>5</mn></msub><mo>*</mo><msub><mi>R</mi><mn>5</mn></msub></mrow><annotation encoding="application/x-tex">R_5*R_5</annotation></semantics></math>
-      的三角形，再减去它延时 5 点的版本。若按本节的 10
-      点循环卷积练习，将线性结果尾巴按模 10 加回。</p>
+      <p>原题用普通星号。令
+      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mrow><mo stretchy="true" form="prefix">[</mo><mi>n</mi><mo stretchy="true" form="postfix">]</mo></mrow><mo>=</mo><msub><mi>R</mi><mn>5</mn></msub><mrow><mo stretchy="true" form="prefix">[</mo><mi>n</mi><mo stretchy="true" form="postfix">]</mo></mrow><mo>*</mo><msub><mi>R</mi><mn>5</mn></msub><mrow><mo stretchy="true" form="prefix">[</mo><mi>n</mi><mo stretchy="true" form="postfix">]</mo></mrow></mrow><annotation encoding="application/x-tex">p[n]=R_5[n]*R_5[n]</annotation></semantics></math>，在
+      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>=</mo><mn>0</mn><mo>,</mo><mi>…</mi><mo>,</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">n=0,\ldots,8</annotation></semantics></math>
+      为
+      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">[</mo><mn>1</mn><mo>,</mo><mn>2</mn><mo>,</mo><mn>3</mn><mo>,</mo><mn>4</mn><mo>,</mo><mn>5</mn><mo>,</mo><mn>4</mn><mo>,</mo><mn>3</mn><mo>,</mo><mn>2</mn><mo>,</mo><mn>1</mn><mo stretchy="true" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">[1,2,3,4,5,4,3,2,1]</annotation></semantics></math>，其余为零。由于
+      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mrow><mo stretchy="true" form="prefix">[</mo><mi>n</mi><mo stretchy="true" form="postfix">]</mo></mrow><mo>=</mo><msub><mi>R</mi><mn>5</mn></msub><mrow><mo stretchy="true" form="prefix">[</mo><mi>n</mi><mo stretchy="true" form="postfix">]</mo></mrow><mo>−</mo><msub><mi>R</mi><mn>5</mn></msub><mrow><mo stretchy="true" form="prefix">[</mo><mi>n</mi><mo>−</mo><mn>5</mn><mo stretchy="true" form="postfix">]</mo></mrow></mrow><annotation encoding="application/x-tex">y[n]=R_5[n]-R_5[n-5]</annotation></semantics></math>，有
+      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mrow><mo stretchy="true" form="prefix">[</mo><mi>n</mi><mo stretchy="true" form="postfix">]</mo></mrow><mo>=</mo><mi>p</mi><mrow><mo stretchy="true" form="prefix">[</mo><mi>n</mi><mo stretchy="true" form="postfix">]</mo></mrow><mo>−</mo><mi>p</mi><mrow><mo stretchy="true" form="prefix">[</mo><mi>n</mi><mo>−</mo><mn>5</mn><mo stretchy="true" form="postfix">]</mo></mrow></mrow><annotation encoding="application/x-tex">f[n]=p[n]-p[n-5]</annotation></semantics></math>，从
+      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">n=0</annotation></semantics></math>
+      起依次为
+      <span class="formula"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">[</mo><mn>1</mn><mo>,</mo><mn>2</mn><mo>,</mo><mn>3</mn><mo>,</mo><mn>4</mn><mo>,</mo><mn>5</mn><mo>,</mo><mn>3</mn><mo>,</mo><mn>1</mn><mo>,</mo><mo form="prefix">−</mo><mn>1</mn><mo>,</mo><mo form="prefix">−</mo><mn>3</mn><mo>,</mo><mo form="prefix">−</mo><mn>5</mn><mo>,</mo><mo form="prefix">−</mo><mn>4</mn><mo>,</mo><mo form="prefix">−</mo><mn>3</mn><mo>,</mo><mo form="prefix">−</mo><mn>2</mn><mo>,</mo><mo form="prefix">−</mo><mn>1</mn><mo stretchy="true" form="postfix">]</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">
+      [1,2,3,4,5,3,1,-1,-3,-5,-4,-3,-2,-1].
+      </annotation></semantics></math></span> 其他样点为零。画图先画两个相差 5
+      拍的三角序列，在重叠区做相减。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mrow><mo stretchy="true" form="prefix">[</mo><mn>10</mn><mo stretchy="true" form="postfix">]</mo></mrow><mo>,</mo><mi>…</mi><mo>,</mo><mi>f</mi><mrow><mo stretchy="true" form="prefix">[</mo><mn>13</mn><mo stretchy="true" form="postfix">]</mo></mrow></mrow><annotation encoding="application/x-tex">f[10],\ldots,f[13]</annotation></semantics></math>
+      仍应画出。</p>
       </section>
       <section id="exercise-3-10" class="level3">
       <h3>【课后题】3.10 · 截断正弦、余弦的三种卷积</h3>
@@ -4518,21 +4543,37 @@
       <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>N</mi><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">2N-1</annotation></semantics></math>。</p>
       </blockquote>
       <p>令
-      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>θ</mi><mo>=</mo><mn>2</mn><mi>π</mi><mi>/</mi><mi>N</mi></mrow><annotation encoding="application/x-tex">\theta=2\pi/N</annotation></semantics></math>，令
+      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>θ</mi><mo>=</mo><mn>2</mn><mi>π</mi><mi>/</mi><mi>N</mi></mrow><annotation encoding="application/x-tex">\theta=2\pi/N</annotation></semantics></math>。当
+      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>≤</mo><mi>n</mi><mo>≤</mo><mn>2</mn><mi>N</mi><mo>−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">0\le n\le2N-2</annotation></semantics></math>
+      时，参与线性卷积的
       <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math>
       从
-      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>max</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>0</mn><mo>,</mo><mi>n</mi><mo>−</mo><mi>N</mi><mo>+</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">\max(0,n-N+1)</annotation></semantics></math>
+      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>L</mi><mo>=</mo><mo>max</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>0</mn><mo>,</mo><mi>n</mi><mo>−</mo><mi>N</mi><mo>+</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">L=\max(0,n-N+1)</annotation></semantics></math>
       到
-      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>min</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>N</mi><mo>−</mo><mn>1</mn><mo>,</mo><mi>n</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">\min(N-1,n)</annotation></semantics></math>。直接法分别对
-      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>cos</mo><mi>θ</mi><mi>k</mi><mo>cos</mo><mi>θ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>n</mi><mo>−</mo><mi>k</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">\cos\theta k\cos\theta(n-k)</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>sin</mo><mi>θ</mi><mi>k</mi><mo>sin</mo><mi>θ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>n</mi><mo>−</mo><mi>k</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">\sin\theta k\sin\theta(n-k)</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>cos</mo><mi>θ</mi><mi>k</mi><mo>sin</mo><mi>θ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>n</mi><mo>−</mo><mi>k</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">\cos\theta k\sin\theta(n-k)</annotation></semantics></math>
-      求和，可用积化和差。频域法分别乘
-      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>X</mi><mn>2</mn></msup><mo>,</mo><msup><mi>Y</mi><mn>2</mn></msup><mo>,</mo><mi>X</mi><mi>Y</mi></mrow><annotation encoding="application/x-tex">X^2,Y^2,XY</annotation></semantics></math>，再
-      IDFT。若题意取
+      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mo>=</mo><mo>min</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>N</mi><mo>−</mo><mn>1</mn><mo>,</mo><mi>n</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">R=\min(N-1,n)</annotation></semantics></math>。记
+      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><mo>=</mo><mi>R</mi><mo>−</mo><mi>L</mi><mo>+</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">K=R-L+1</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>n</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><msubsup><mo>∑</mo><mrow><mi>k</mi><mo>=</mo><mi>L</mi></mrow><mi>R</mi></msubsup><mo>cos</mo><mrow><mo stretchy="true" form="prefix">[</mo><mi>θ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>2</mn><mi>k</mi><mo>−</mo><mi>n</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo stretchy="true" form="postfix">]</mo></mrow></mrow><annotation encoding="application/x-tex">S(n)=\sum_{k=L}^{R}\cos[\theta(2k-n)]</annotation></semantics></math>。因
+      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>L</mi><mo>+</mo><mi>R</mi><mo>=</mo><mi>n</mi></mrow><annotation encoding="application/x-tex">L+R=n</annotation></semantics></math>，用等比和得
+      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>n</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mo>sin</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>K</mi><mi>θ</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>/</mi><mo>sin</mo><mi>θ</mi></mrow><annotation encoding="application/x-tex">S(n)=\sin(K\theta)/\sin\theta</annotation></semantics></math>（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo>&gt;</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">N&gt;2</annotation></semantics></math>）；<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo>=</mo><mn>1</mn><mo>,</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">N=1,2</annotation></semantics></math>
+      时直接取
+      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><mo>cos</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>θ</mi><mi>n</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">K\cos(\theta n)</annotation></semantics></math>。</p>
+      <p>用积化和差，两个同类卷积留下余弦和；交叉卷积的
+      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>sin</mo><mrow><mo stretchy="true" form="prefix">[</mo><mi>θ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>n</mi><mo>−</mo><mn>2</mn><mi>k</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo stretchy="true" form="postfix">]</mo></mrow></mrow><annotation encoding="application/x-tex">\sin[\theta(n-2k)]</annotation></semantics></math>
+      在对称下标两两相消。结果为
+      <span class="formula"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mtable><mtr><mtd columnalign="right" style="text-align: right"><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo>*</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mo stretchy="true" form="prefix">[</mo><mi>n</mi><mo stretchy="true" form="postfix">]</mo></mrow></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><mfrac displaystyle="false"><mn>1</mn><mn>2</mn></mfrac><mo minsize="1.2" maxsize="1.2" stretchy="false" form="prefix">(</mo><mi>S</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>n</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>+</mo><mi>K</mi><mo>cos</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>θ</mi><mi>n</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo minsize="1.2" maxsize="1.2" stretchy="false" form="postfix">)</mo><mo>,</mo></mtd></mtr><mtr><mtd columnalign="right" style="text-align: right"><mrow><mo stretchy="true" form="prefix">(</mo><mi>y</mi><mo>*</mo><mi>y</mi><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mo stretchy="true" form="prefix">[</mo><mi>n</mi><mo stretchy="true" form="postfix">]</mo></mrow></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><mfrac displaystyle="false"><mn>1</mn><mn>2</mn></mfrac><mo minsize="1.2" maxsize="1.2" stretchy="false" form="prefix">(</mo><mi>S</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>n</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>−</mo><mi>K</mi><mo>cos</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>θ</mi><mi>n</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo minsize="1.2" maxsize="1.2" stretchy="false" form="postfix">)</mo><mo>,</mo></mtd></mtr><mtr><mtd columnalign="right" style="text-align: right"><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo>*</mo><mi>y</mi><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mo stretchy="true" form="prefix">[</mo><mi>n</mi><mo stretchy="true" form="postfix">]</mo></mrow></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><mfrac displaystyle="false"><mn>1</mn><mn>2</mn></mfrac><mi>K</mi><mo>sin</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>θ</mi><mi>n</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>.</mi></mtd></mtr></mtable><annotation encoding="application/x-tex">
+      \begin{aligned}
+      (x*x)[n]&amp;=\tfrac12\big(S(n)+K\cos(\theta n)\big),\\
+      (y*y)[n]&amp;=\tfrac12\big(S(n)-K\cos(\theta n)\big),\\
+      (x*y)[n]&amp;=\tfrac12K\sin(\theta n).
+      \end{aligned}
+      </annotation></semantics></math></span> 上述范围外均为零。频域算法要把
+      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>,</mo><mi>y</mi></mrow><annotation encoding="application/x-tex">x,y</annotation></semantics></math>
+      补零到至少
+      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>N</mi><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">2N-1</annotation></semantics></math>
+      点，分别计算
+      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>X</mi><mn>2</mn></msup><mo>,</mo><msup><mi>Y</mi><mn>2</mn></msup><mo>,</mo><mi>X</mi><mi>Y</mi></mrow><annotation encoding="application/x-tex">X^2,Y^2,XY</annotation></semantics></math>
+      的 IDFT。保留原来
       <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>N</mi><annotation encoding="application/x-tex">N</annotation></semantics></math>
-      点循环卷积，在
-      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo>&gt;</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">N&gt;2</annotation></semantics></math>
-      时三个结果分别为
-      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo>cos</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>θ</mi><mi>n</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">N\cos(\theta n)/2</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix">−</mo><mi>N</mi><mo>cos</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>θ</mi><mi>n</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">-N\cos(\theta n)/2</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo>sin</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>θ</mi><mi>n</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">N\sin(\theta n)/2</annotation></semantics></math>。</p>
+      点只会得到循环卷积。</p>
       </section>
       <section id="exercise-3-18" class="level3">
       <h3>【课后题】3.18 · 循环卷积哪些点没有折回</h3>
@@ -4894,10 +4935,14 @@
       <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>e</mi><mrow><msub><mi>s</mi><mi>i</mi></msub><mi>T</mi></mrow></msup><annotation encoding="application/x-tex">e^{s_i T}</annotation></semantics></math>。例如
       <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>s</mi><mi>i</mi></msub><mo>=</mo><mo form="prefix">−</mo><mn>1</mn><mo>,</mo><mspace width="0.222em"></mspace><mi>T</mi><mo>=</mo><mn>0.5</mn></mrow><annotation encoding="application/x-tex">s_i=-1,\ T=0.5</annotation></semantics></math>
       给极点
-      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>e</mi><mrow><mo form="prefix">−</mo><mn>0.5</mn></mrow></msup><annotation encoding="application/x-tex">e^{-0.5}</annotation></semantics></math>，落在单位圆内。若采用增益归一化，整个
+      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>e</mi><mrow><mo form="prefix">−</mo><mn>0.5</mn></mrow></msup><annotation encoding="application/x-tex">e^{-0.5}</annotation></semantics></math>，落在单位圆内。若采用带
+      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>T</mi><annotation encoding="application/x-tex">T</annotation></semantics></math>
+      的尺度约定，整个
       <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mrow><mo stretchy="true" form="prefix">[</mo><mi>n</mi><mo stretchy="true" form="postfix">]</mo></mrow></mrow><annotation encoding="application/x-tex">h[n]</annotation></semantics></math>
       乘
-      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>T</mi><annotation encoding="application/x-tex">T</annotation></semantics></math>。频率副本会相加。</li>
+      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>T</mi><annotation encoding="application/x-tex">T</annotation></semantics></math>。频率副本会相加。乘
+      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>T</mi><annotation encoding="application/x-tex">T</annotation></semantics></math>
+      用于统一频谱尺度，实际直流增益仍由频率响应决定。</li>
       </ul>
       <p>已知
       <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>H</mi><mi>a</mi></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>s</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>3</mn><mi>/</mi><mrow><mo stretchy="true" form="prefix">(</mo><msup><mi>s</mi><mn>2</mn></msup><mo>+</mo><mn>4</mn><mi>s</mi><mo>+</mo><mn>3</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">H_a(s)=3/(s^2+4s+3)</annotation></semantics></math>，采样周期
@@ -4920,7 +4965,9 @@
       {1-0.829661z^{-1}+0.135335z^{-2}},\qquad |z|&gt;e^{-0.5}.
       \end{aligned}
       </annotation></semantics></math></span></p>
-      <p>若指定使用带幅度归一化的
+      <p>若指定使用带
+      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>T</mi><annotation encoding="application/x-tex">T</annotation></semantics></math>
+      的尺度约定
       <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mrow><mo stretchy="true" form="prefix">[</mo><mi>n</mi><mo stretchy="true" form="postfix">]</mo></mrow><mo>=</mo><mi>T</mi><msub><mi>h</mi><mi>a</mi></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>n</mi><mi>T</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">h[n]=T h_a(nT)</annotation></semantics></math>，则把主式整体乘
       <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo>=</mo><mn>0.5</mn></mrow><annotation encoding="application/x-tex">T=0.5</annotation></semantics></math>，分子变成
       <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.287550</mn><msup><mi>z</mi><mrow><mo form="prefix">−</mo><mn>1</mn></mrow></msup></mrow><annotation encoding="application/x-tex">0.287550z^{-1}</annotation></semantics></math>，极点和
@@ -5366,7 +5413,20 @@
       <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>π</mi><mi>/</mi><mn>6</mn><mo>,</mo><mn>5</mn><mi>π</mi><mi>/</mi><mn>6</mn></mrow><annotation encoding="application/x-tex">\pi/6,5\pi/6</annotation></semantics></math>，对应预畸变频率
       <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mn>2</mn><mi>/</mi><mi>T</mi><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mo stretchy="true" form="prefix">(</mo><mn>2</mn><mo>−</mo><msqrt><mn>3</mn></msqrt><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">(2/T)(2-\sqrt3)</annotation></semantics></math>
       与
-      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mn>2</mn><mi>/</mi><mi>T</mi><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mo stretchy="true" form="prefix">(</mo><mn>2</mn><mo>+</mo><msqrt><mn>3</mn></msqrt><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">(2/T)(2+\sqrt3)</annotation></semantics></math>。若按三阶低通原型设计，带通总阶数为六阶；卷面写清阶数指原型还是最终滤波器。</p>
+      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mn>2</mn><mi>/</mi><mi>T</mi><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mo stretchy="true" form="prefix">(</mo><mn>2</mn><mo>+</mo><msqrt><mn>3</mn></msqrt><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">(2/T)(2+\sqrt3)</annotation></semantics></math>。按三阶巴特沃思低通原型设计，设
+      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>q</mi><mo>=</mo><msup><mi>z</mi><mrow><mo form="prefix">−</mo><mn>1</mn></mrow></msup></mrow><annotation encoding="application/x-tex">q=z^{-1}</annotation></semantics></math>，双线性变量归一后为
+      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>u</mi><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>q</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>/</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>+</mo><mi>q</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">u=(1-q)/(1+q)</annotation></semantics></math>。预畸变两边的归一化频率乘积为
+      1，差为
+      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><msqrt><mn>3</mn></msqrt></mrow><annotation encoding="application/x-tex">2\sqrt3</annotation></semantics></math>，于是低通原型变量为
+      <span class="formula"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>=</mo><mfrac><mrow><msup><mi>u</mi><mn>2</mn></msup><mo>+</mo><mn>1</mn></mrow><mrow><mn>2</mn><msqrt><mn>3</mn></msqrt><mspace width="0.167em"></mspace><mi>u</mi></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>1</mn><mo>+</mo><msup><mi>q</mi><mn>2</mn></msup></mrow><mrow><msqrt><mn>3</mn></msqrt><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><msup><mi>q</mi><mn>2</mn></msup><mo stretchy="true" form="postfix">)</mo></mrow></mrow></mfrac><mo>,</mo><mspace width="2.0em"></mspace><mi>H</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>z</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mfrac><mn>1</mn><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>+</mo><mi>p</mi><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>+</mo><mi>p</mi><mo>+</mo><msup><mi>p</mi><mn>2</mn></msup><mo stretchy="true" form="postfix">)</mo></mrow></mrow></mfrac><mi>.</mi></mrow><annotation encoding="application/x-tex">
+      p=\frac{u^2+1}{2\sqrt3\,u}=\frac{1+q^2}{\sqrt3(1-q^2)},\qquad
+      H(z)=\frac{1}{(1+p)(1+p+p^2)}.
+      </annotation></semantics></math></span> 代入两个数字带边，得到
+      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>=</mo><mo form="prefix">−</mo><mi>j</mi></mrow><annotation encoding="application/x-tex">p=-j</annotation></semantics></math>
+      与
+      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>=</mo><mi>j</mi></mrow><annotation encoding="application/x-tex">p=j</annotation></semantics></math>，两处均为
+      3 dB
+      边界。此时带通的总阶数是六阶。若把原题的“三阶”理解为最终带通阶数，常规的巴特沃思低通到带通代换会把原型阶数加倍，无法由整数阶原型得到三阶带通。</p>
       </section>
       </section>
       <section id="practice-4-3" class="level2">
@@ -6537,8 +6597,12 @@
       <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>π</mi><mi>k</mi></mrow><annotation encoding="application/x-tex">\pi k</annotation></semantics></math>（模
       <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>π</mi></mrow><annotation encoding="application/x-tex">2\pi</annotation></semantics></math>）。两图都关于
       3.5 点对称，都是 II 型，群延迟 3.5
-      点；格点之间的连续幅频响应可不同，须分别算 DTFT
-      或加密频率网格。</p>
+      点；本题在格点之间的连续幅度不同。若连续幅度处处相等，两组
+      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mrow><mo stretchy="true" form="prefix">|</mo><mi>H</mi><mrow><mo stretchy="true" form="prefix">(</mo><msup><mi>e</mi><mrow><mi>j</mi><mi>ω</mi></mrow></msup><mo stretchy="true" form="postfix">)</mo></mrow><mo stretchy="true" form="postfix">|</mo></mrow><mn>2</mn></msup><annotation encoding="application/x-tex">|H(e^{j\omega})|^2</annotation></semantics></math>
+      的傅里叶系数也会相等；但其中对应 7 拍的自相关项各为
+      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>h</mi><mn>1</mn></msub><mrow><mo stretchy="true" form="prefix">[</mo><mn>0</mn><mo stretchy="true" form="postfix">]</mo></mrow><msub><mi>h</mi><mn>1</mn></msub><mrow><mo stretchy="true" form="prefix">[</mo><mn>7</mn><mo stretchy="true" form="postfix">]</mo></mrow></mrow><annotation encoding="application/x-tex">h_1[0]h_1[7]</annotation></semantics></math>
+      和
+      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>h</mi><mn>2</mn></msub><mrow><mo stretchy="true" form="prefix">[</mo><mn>0</mn><mo stretchy="true" form="postfix">]</mo></mrow><msub><mi>h</mi><mn>2</mn></msub><mrow><mo stretchy="true" form="prefix">[</mo><mn>7</mn><mo stretchy="true" form="postfix">]</mo></mrow></mrow><annotation encoding="application/x-tex">h_2[0]h_2[7]</annotation></semantics></math>，由图上两组端点高度可知两值不同。</p>
       </section>
       <section id="exercise-5-9" class="level3">
       <h3>【课后题】5.9 · 33 点与 34 点高通的单过渡样点</h3>
@@ -6560,12 +6624,15 @@
       型；正频一侧确定后用共轭条件填写另一侧。</p>
       </blockquote>
       <p>令
-      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>k</mi><mi>c</mi></msub><mo>=</mo><mn>3</mn><mi>N</mi><mi>/</mi><mn>8</mn></mrow><annotation encoding="application/x-tex">k_c=3N/8</annotation></semantics></math>。取最接近边界的整数格点，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo>=</mo><mn>33</mn></mrow><annotation encoding="application/x-tex">N=33</annotation></semantics></math>
+      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>k</mi><mi>c</mi></msub><mo>=</mo><mn>3</mn><mi>N</mi><mi>/</mi><mn>8</mn></mrow><annotation encoding="application/x-tex">k_c=3N/8</annotation></semantics></math>。边界不恰在格点上。按选离边界最近的正频格点这一约定，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo>=</mo><mn>33</mn></mrow><annotation encoding="application/x-tex">N=33</annotation></semantics></math>
       时取
       <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>=</mo><mn>12</mn></mrow><annotation encoding="application/x-tex">k=12</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo>=</mo><mn>34</mn></mrow><annotation encoding="application/x-tex">N=34</annotation></semantics></math>
       时取
-      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>=</mo><mn>13</mn></mrow><annotation encoding="application/x-tex">k=13</annotation></semantics></math>，该点幅度为
-      0.39，之下为 0、之上为 1。正频采样相位分别取
+      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>=</mo><mn>13</mn></mrow><annotation encoding="application/x-tex">k=13</annotation></semantics></math>。该点幅度为
+      0.39，在正频半圈内，其下为 0、其上为
+      1。若课堂约定把过渡点放在第一格通带样点，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo>=</mo><mn>33</mn></mrow><annotation encoding="application/x-tex">N=33</annotation></semantics></math>
+      须改取
+      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>=</mo><mn>13</mn></mrow><annotation encoding="application/x-tex">k=13</annotation></semantics></math>。正频采样相位分别取
       <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix">−</mo><mi>α</mi><msub><mi>ω</mi><mi>k</mi></msub></mrow><annotation encoding="application/x-tex">-\alpha\omega_k</annotation></semantics></math>
       和
       <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>π</mi><mi>/</mi><mn>2</mn><mo>−</mo><mi>α</mi><msub><mi>ω</mi><mi>k</mi></msub></mrow><annotation encoding="application/x-tex">\pi/2-\alpha\omega_k</annotation></semantics></math>。偶长在
@@ -6654,7 +6721,7 @@
       <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mrow><mo stretchy="true" form="prefix">[</mo><mi>n</mi><mo stretchy="true" form="postfix">]</mo></mrow></mrow><annotation encoding="application/x-tex">h[n]</annotation></semantics></math>
       可单独选择。逐项取
       <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mrow><mo stretchy="true" form="prefix">[</mo><mi>n</mi><mo stretchy="true" form="postfix">]</mo></mrow><mo>=</mo><msub><mi>h</mi><mi>d</mi></msub><mrow><mo stretchy="true" form="prefix">[</mo><mi>n</mi><mo stretchy="true" form="postfix">]</mo></mrow></mrow><annotation encoding="application/x-tex">h[n]=h_d[n]</annotation></semantics></math>，第二项变成零，总误差已经最小。这就是<strong>矩形截断</strong>。例如
-      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>h</mi><mi>d</mi></msub><mrow><mo stretchy="true" form="prefix">[</mo><mo form="prefix">−</mo><mn>1</mn><mo stretchy="true" form="postfix">]</mo></mrow><mo>=</mo><mn>2</mn><mo>,</mo><msub><mi>h</mi><mi>d</mi></msub><mrow><mo stretchy="true" form="prefix">[</mo><mn>0</mn><mo stretchy="true" form="postfix">]</mo></mrow><mo>=</mo><mn>3</mn><mo>,</mo><msub><mi>h</mi><mi>d</mi></msub><mrow><mo stretchy="true" form="prefix">[</mo><mn>1</mn><mo stretchy="true" form="postfix">]</mo></mrow><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">h_d[-1]=2,h_d[0]=3,h_d[1]=1</annotation></semantics></math>，只允许留
+      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>h</mi><mi>d</mi></msub><mrow><mo stretchy="true" form="prefix">[</mo><mo form="prefix">−</mo><mn>1</mn><mo stretchy="true" form="postfix">]</mo></mrow><mo>=</mo><mn>2</mn><mo>,</mo><msub><mi>h</mi><mi>d</mi></msub><mrow><mo stretchy="true" form="prefix">[</mo><mn>0</mn><mo stretchy="true" form="postfix">]</mo></mrow><mo>=</mo><mn>3</mn><mo>,</mo><msub><mi>h</mi><mi>d</mi></msub><mrow><mo stretchy="true" form="prefix">[</mo><mn>1</mn><mo stretchy="true" form="postfix">]</mo></mrow><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">h_d[-1]=2,h_d[0]=3,h_d[1]=1</annotation></semantics></math>、其余位置为零，只允许留
       <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">N=1</annotation></semantics></math>
       个点，最佳就是
       <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mrow><mo stretchy="true" form="prefix">[</mo><mn>0</mn><mo stretchy="true" form="postfix">]</mo></mrow><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">h[0]=3</annotation></semantics></math>，剩下误差
@@ -7452,11 +7519,72 @@
       <blockquote>
       <p><strong>做题必备知识</strong>　给每一个发生舍入的乘法输出标独立噪声源，用其到输出的传递函数计算噪声增益。</p>
       </blockquote>
-      <p>对直接 II 型、6
-      种一阶级联图和并联图，逐个噪声源把其他输入置零，求
-      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>G</mi><mi>i</mi></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>z</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">G_i(z)</annotation></semantics></math>。在相同舍入模型下用
-      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">(</mo><msup><mi>Δ</mi><mn>2</mn></msup><mi>/</mi><mn>12</mn><mo stretchy="true" form="postfix">)</mo></mrow><msub><mo>∑</mo><mi>i</mi></msub><msub><mo>∑</mo><mi>n</mi></msub><msup><mrow><mo stretchy="true" form="prefix">|</mo><msub><mi>g</mi><mi>i</mi></msub><mrow><mo stretchy="true" form="prefix">[</mo><mi>n</mi><mo stretchy="true" form="postfix">]</mo></mrow><mo stretchy="true" form="postfix">|</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">(\Delta^2/12)\sum_i\sum_n|g_i[n]|^2</annotation></semantics></math>
-      比较。级联换序会改变前级噪声经过的后级，比较时应固定乘法器是否舍入及整体增益放置规则。</p>
+      <p>以下按<strong>每个非单位乘法器输出独立舍入一次</strong>计算，误差方差记为
+      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>σ</mi><mi>e</mi><mn>2</mn></msubsup><mo>=</mo><msup><mi>Δ</mi><mn>2</mn></msup><mi>/</mi><mn>12</mn></mrow><annotation encoding="application/x-tex">\sigma_e^2=\Delta^2/12</annotation></semantics></math>。加法器用足够位数，误差到输出的传递函数记
+      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>G</mi><mi>i</mi></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>z</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">G_i(z)</annotation></semantics></math>，总方差为
+      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>σ</mi><mi>e</mi><mn>2</mn></msubsup><msub><mo>∑</mo><mi>i</mi></msub><mo stretchy="false" form="postfix">∥</mo><msub><mi>G</mi><mi>i</mi></msub><msubsup><mo stretchy="false" form="postfix">∥</mo><mn>2</mn><mn>2</mn></msubsup></mrow><annotation encoding="application/x-tex">\sigma_e^2\sum_i\|G_i\|_2^2</annotation></semantics></math>。这里
+      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="postfix">∥</mo><mi>G</mi><msubsup><mo stretchy="false" form="postfix">∥</mo><mn>2</mn><mn>2</mn></msubsup></mrow><annotation encoding="application/x-tex">\|G\|_2^2</annotation></semantics></math>
+      表示冲激响应的平方和。</p>
+      <ul>
+      <li><strong>直接 II 型。</strong>
+      两个反馈乘法误差进入内部状态的求和点，到输出均经过
+      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>z</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">H(z)</annotation></semantics></math>。两处前馈乘法误差直接进入输出求和点。因子为
+      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mo stretchy="false" form="postfix">∥</mo><mi>H</mi><msubsup><mo stretchy="false" form="postfix">∥</mo><mn>2</mn><mn>2</mn></msubsup><mo>+</mo><mn>2</mn><mo>≈</mo><mn>2.864</mn></mrow><annotation encoding="application/x-tex">2\|H\|_2^2+2\approx2.864</annotation></semantics></math>。</li>
+      <li><strong>级联。</strong> 分成
+      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>=</mo><mn>1</mn><mi>/</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><mn>0.4</mn><mi>q</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">A=1/(1-0.4q)</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi><mo>=</mo><mn>1</mn><mi>/</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><mn>0.8</mn><mi>q</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">B=1/(1-0.8q)</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><mo>=</mo><mn>0.5</mn><mo>−</mo><mn>0.3</mn><mi>q</mi></mrow><annotation encoding="application/x-tex">C=0.5-0.3q</annotation></semantics></math>，六种接法是这三节的六种排列。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>,</mo><mi>B</mi></mrow><annotation encoding="application/x-tex">A,B</annotation></semantics></math>
+      各有一处反馈乘法，其误差经过本节及所有后续节。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>C</mi><annotation encoding="application/x-tex">C</annotation></semantics></math>
+      的两处乘法误差从本节输出注入，只经过后续节。例如
+      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>→</mo><mi>B</mi><mo>→</mo><mi>C</mi></mrow><annotation encoding="application/x-tex">A\to B\to C</annotation></semantics></math>
+      的因子为
+      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="postfix">∥</mo><mi>A</mi><mi>B</mi><mi>C</mi><msubsup><mo stretchy="false" form="postfix">∥</mo><mn>2</mn><mn>2</mn></msubsup><mi>+</mi><mo stretchy="false" form="postfix">∥</mo><mi>B</mi><mi>C</mi><msubsup><mo stretchy="false" form="postfix">∥</mo><mn>2</mn><mn>2</mn></msubsup><mo>+</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">\|ABC\|_2^2+\|BC\|_2^2+2</annotation></semantics></math>。</li>
+      <li><strong>并联。</strong>
+      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi><mo>=</mo><mn>0.25</mn><mi>A</mi><mo>+</mo><mn>0.25</mn><mi>B</mi></mrow><annotation encoding="application/x-tex">H=0.25A+0.25B</annotation></semantics></math>。若每路先做全极点递推、再乘
+      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0.25</mn><annotation encoding="application/x-tex">0.25</annotation></semantics></math>，前者的乘法误差经
+      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.25</mn><mi>A</mi></mrow><annotation encoding="application/x-tex">0.25A</annotation></semantics></math>
+      或
+      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.25</mn><mi>B</mi></mrow><annotation encoding="application/x-tex">0.25B</annotation></semantics></math>，后者直接到输出。因子为
+      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mo>+</mo><msup><mrow><mo stretchy="true" form="prefix">(</mo><mn>0.25</mn><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mrow><mo stretchy="true" form="prefix">(</mo><mo stretchy="false" form="postfix">∥</mo><mi>A</mi><msubsup><mo stretchy="false" form="postfix">∥</mo><mn>2</mn><mn>2</mn></msubsup><mi>+</mi><mo stretchy="false" form="postfix">∥</mo><mi>B</mi><msubsup><mo stretchy="false" form="postfix">∥</mo><mn>2</mn><mn>2</mn></msubsup><mo stretchy="true" form="postfix">)</mo></mrow><mo>≈</mo><mn>2.248</mn></mrow><annotation encoding="application/x-tex">2+(0.25)^2(\|A\|_2^2+\|B\|_2^2)\approx2.248</annotation></semantics></math>。</li>
+      </ul>
+      <table>
+      <thead>
+      <tr>
+      <th>级联顺序（从输入到输出）</th>
+      <th style="text-align: right;">输出噪声方差除以
+      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msubsup><mi>σ</mi><mi>e</mi><mn>2</mn></msubsup><annotation encoding="application/x-tex">\sigma_e^2</annotation></semantics></math></th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr>
+      <td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>→</mo><mi>B</mi><mo>→</mo><mi>C</mi></mrow><annotation encoding="application/x-tex">A\to B\to C</annotation></semantics></math></td>
+      <td style="text-align: right;">2.710</td>
+      </tr>
+      <tr>
+      <td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>→</mo><mi>C</mi><mo>→</mo><mi>B</mi></mrow><annotation encoding="application/x-tex">A\to C\to B</annotation></semantics></math></td>
+      <td style="text-align: right;">8.765</td>
+      </tr>
+      <tr>
+      <td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi><mo>→</mo><mi>A</mi><mo>→</mo><mi>C</mi></mrow><annotation encoding="application/x-tex">B\to A\to C</annotation></semantics></math></td>
+      <td style="text-align: right;">2.694</td>
+      </tr>
+      <tr>
+      <td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi><mo>→</mo><mi>C</mi><mo>→</mo><mi>A</mi></mrow><annotation encoding="application/x-tex">B\to C\to A</annotation></semantics></math></td>
+      <td style="text-align: right;">4.003</td>
+      </tr>
+      <tr>
+      <td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><mo>→</mo><mi>A</mi><mo>→</mo><mi>B</mi></mrow><annotation encoding="application/x-tex">C\to A\to B</annotation></semantics></math></td>
+      <td style="text-align: right;">22.035</td>
+      </tr>
+      <tr>
+      <td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><mo>→</mo><mi>B</mi><mo>→</mo><mi>A</mi></mrow><annotation encoding="application/x-tex">C\to B\to A</annotation></semantics></math></td>
+      <td style="text-align: right;">20.448</td>
+      </tr>
+      </tbody>
+      </table>
+      <p>在这个噪声模型和增益接法下，并联的方差最小，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><mo>→</mo><mi>A</mi><mo>→</mo><mi>B</mi></mrow><annotation encoding="application/x-tex">C\to A\to B</annotation></semantics></math>
+      最大。并联若把
+      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0.25</mn><annotation encoding="application/x-tex">0.25</annotation></semantics></math>
+      放到递推之前，四处误差都经过相应极点节，方差因子改为
+      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mrow><mo stretchy="true" form="prefix">(</mo><mo stretchy="false" form="postfix">∥</mo><mi>A</mi><msubsup><mo stretchy="false" form="postfix">∥</mo><mn>2</mn><mn>2</mn></msubsup><mi>+</mi><mo stretchy="false" form="postfix">∥</mo><mi>B</mi><msubsup><mo stretchy="false" form="postfix">∥</mo><mn>2</mn><mn>2</mn></msubsup><mo stretchy="true" form="postfix">)</mo></mrow><mo>≈</mo><mn>7.937</mn></mrow><annotation encoding="application/x-tex">2(\|A\|_2^2+\|B\|_2^2)\approx7.937</annotation></semantics></math>。因此比较时要同时写出缩放乘法放在哪里。</p>
       </section>
       <section id="exercise-6-11" class="level3">
       <h3>【课后题】6.11 · 用补码演示中途溢出后恢复</h3>
@@ -7520,7 +7648,10 @@
       时，对任何非零状态都有
       <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">|</mo><mi>Q</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>a</mi><mi>y</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo stretchy="true" form="postfix">|</mo></mrow><mo>&lt;</mo><mrow><mo stretchy="true" form="prefix">|</mo><mi>y</mi><mo stretchy="true" form="postfix">|</mo></mrow></mrow><annotation encoding="application/x-tex">|Q(ay)|&lt;|y|</annotation></semantics></math>。状态落在
       3
-      位量化网格上，因此有限步必到零。若采用对负数向下取整的补码规则，这个推理不成立，需单独核对题设的截尾定义。</p>
+      位量化网格上，因此有限步必到零。若直接截掉补码低位，规则实际为向负无穷取整，结论可能改变。例如
+      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>=</mo><mn>0.75</mn></mrow><annotation encoding="application/x-tex">a=0.75</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mrow><mo stretchy="true" form="prefix">[</mo><mi>n</mi><mo>−</mo><mn>1</mn><mo stretchy="true" form="postfix">]</mo></mrow><mo>=</mo><mo form="prefix">−</mo><mi>Δ</mi></mrow><annotation encoding="application/x-tex">y[n-1]=-\Delta</annotation></semantics></math>
+      时，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mi>y</mi><mrow><mo stretchy="true" form="prefix">[</mo><mi>n</mi><mo>−</mo><mn>1</mn><mo stretchy="true" form="postfix">]</mo></mrow><mo>=</mo><mo form="prefix">−</mo><mn>0.75</mn><mi>Δ</mi></mrow><annotation encoding="application/x-tex">ay[n-1]=-0.75\Delta</annotation></semantics></math>，向下取整又得到
+      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix">−</mo><mi>Δ</mi></mrow><annotation encoding="application/x-tex">-\Delta</annotation></semantics></math>，形成零输入定值。</p>
       </section>
       <section id="exercise-6-14" class="level3">
       <h3>【课后题】6.14 · 用冲激响应绝对和逐节点缩放</h3>
@@ -7551,12 +7682,73 @@
       <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mo>ℓ</mo><mn>1</mn></msub><annotation encoding="application/x-tex">\ell_1</annotation></semantics></math>
       增益；此题两一阶节的冲激响应非负。</p>
       </blockquote>
-      <p>对状态和输出节点，直接及单次缩放级联的全网络增益为
-      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>10</mn><mo>⋅</mo><mn>5</mn><mo>=</mo><mn>50</mn></mrow><annotation encoding="application/x-tex">10\cdot5=50</annotation></semantics></math>，取
-      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>A</mi><mn>1</mn></msub><mo>=</mo><msub><mi>A</mi><mn>2</mn></msub><mo>=</mo><mn>0.02</mn></mrow><annotation encoding="application/x-tex">A_1=A_2=0.02</annotation></semantics></math>。逐段时可取
-      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>A</mi><mn>3</mn></msub><mo>=</mo><mn>0.1</mn><mo>,</mo><msub><mi>A</mi><mn>4</mn></msub><mo>=</mo><mn>0.2</mn></mrow><annotation encoding="application/x-tex">A_3=0.1,A_4=0.2</annotation></semantics></math>，常值满量程输入的输出极限均为
-      1。若乘积也必须独立限制，例如直接型的
-      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.7</mn><mi>y</mi><mrow><mo stretchy="true" form="prefix">[</mo><mi>n</mi><mo>−</mo><mn>1</mn><mo stretchy="true" form="postfix">]</mo></mrow></mrow><annotation encoding="application/x-tex">1.7y[n-1]</annotation></semantics></math>，须进一步检查乘法节点；信噪比比较用各图的噪声传递函数和同一舍入位置约定。</p>
+      <p>记
+      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>G</mi><mn>1</mn></msub><mo>=</mo><mn>1</mn><mi>/</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><mn>0.9</mn><mi>q</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">G_1=1/(1-0.9q)</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>G</mi><mn>2</mn></msub><mo>=</mo><mn>1</mn><mi>/</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><mn>0.8</mn><mi>q</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">G_2=1/(1-0.8q)</annotation></semantics></math>。两个一阶冲激响应都非负，绝对和分别为
+      10 和 5，整体
+      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi><mo>=</mo><msub><mi>G</mi><mn>1</mn></msub><msub><mi>G</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">H=G_1G_2</annotation></semantics></math>
+      的绝对和为 50。不同比例下，必须检查的最大值如下。</p>
+      <table>
+      <colgroup>
+      <col style="width: 25%" />
+      <col style="width: 25%" />
+      <col style="width: 25%" />
+      <col style="width: 25%" />
+      </colgroup>
+      <thead>
+      <tr>
+      <th>结构</th>
+      <th>限制最紧的节点</th>
+      <th>可取的比例因子</th>
+      <th>最大输出</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr>
+      <td>直接型，所有支路都限幅</td>
+      <td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.7</mn><mi>y</mi><mrow><mo stretchy="true" form="prefix">[</mo><mi>n</mi><mo>−</mo><mn>1</mn><mo stretchy="true" form="postfix">]</mo></mrow></mrow><annotation encoding="application/x-tex">1.7y[n-1]</annotation></semantics></math>
+      的最大绝对值为
+      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>85</mn><msub><mi>A</mi><mn>1</mn></msub></mrow><annotation encoding="application/x-tex">85A_1</annotation></semantics></math></td>
+      <td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>A</mi><mn>1</mn></msub><mo>=</mo><mn>1</mn><mi>/</mi><mn>85</mn></mrow><annotation encoding="application/x-tex">A_1=1/85</annotation></semantics></math></td>
+      <td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>50</mn><mi>/</mi><mn>85</mn><mo>≈</mo><mn>0.588</mn></mrow><annotation encoding="application/x-tex">50/85\approx0.588</annotation></semantics></math></td>
+      </tr>
+      <tr>
+      <td>级联，仅总输入缩放</td>
+      <td>第二节输出的最大绝对值为
+      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>50</mn><msub><mi>A</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">50A_2</annotation></semantics></math></td>
+      <td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>A</mi><mn>2</mn></msub><mo>=</mo><mn>1</mn><mi>/</mi><mn>50</mn></mrow><annotation encoding="application/x-tex">A_2=1/50</annotation></semantics></math></td>
+      <td>1</td>
+      </tr>
+      <tr>
+      <td>级联，分节缩放</td>
+      <td>第一节限于
+      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>10</mn><msub><mi>A</mi><mn>3</mn></msub></mrow><annotation encoding="application/x-tex">10A_3</annotation></semantics></math>，第二节再由
+      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>5</mn><msub><mi>A</mi><mn>4</mn></msub></mrow><annotation encoding="application/x-tex">5A_4</annotation></semantics></math>
+      限幅</td>
+      <td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>A</mi><mn>3</mn></msub><mo>=</mo><mn>1</mn><mi>/</mi><mn>10</mn><mo>,</mo><mspace width="0.222em"></mspace><msub><mi>A</mi><mn>4</mn></msub><mo>=</mo><mn>1</mn><mi>/</mi><mn>5</mn></mrow><annotation encoding="application/x-tex">A_3=1/10,\ A_4=1/5</annotation></semantics></math></td>
+      <td>1</td>
+      </tr>
+      </tbody>
+      </table>
+      <p>直接型的反馈和为
+      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mi>H</mi><mo>−</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><msub><mi>A</mi><mn>1</mn></msub><mi>X</mi></mrow><annotation encoding="application/x-tex">(H-1)A_1X</annotation></semantics></math>，绝对和为
+      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>49</mn><msub><mi>A</mi><mn>1</mn></msub></mrow><annotation encoding="application/x-tex">49A_1</annotation></semantics></math>，另一乘积支路的上界是
+      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>36</mn><msub><mi>A</mi><mn>1</mn></msub></mrow><annotation encoding="application/x-tex">36A_1</annotation></semantics></math>，都小于
+      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>85</mn><msub><mi>A</mi><mn>1</mn></msub></mrow><annotation encoding="application/x-tex">85A_1</annotation></semantics></math>。如果允许乘积和中间和保留进位、只限制写回的状态与输出，直接型可改用
+      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>A</mi><mn>1</mn></msub><mo>=</mo><mn>1</mn><mi>/</mi><mn>50</mn></mrow><annotation encoding="application/x-tex">A_1=1/50</annotation></semantics></math>。这是不同的字长条件。</p>
+      <p>比较噪声时，假设比例和反馈乘法分别产生方差为
+      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msubsup><mi>σ</mi><mi>e</mi><mn>2</mn></msubsup><annotation encoding="application/x-tex">\sigma_e^2</annotation></semantics></math>
+      的独立舍入误差，加法不额外舍入。由
+      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mrow><mo stretchy="true" form="prefix">[</mo><mi>n</mi><mo stretchy="true" form="postfix">]</mo></mrow><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>9</mn><mo>⋅</mo><msup><mn>0.9</mn><mi>n</mi></msup><mo>−</mo><mn>8</mn><mo>⋅</mo><msup><mn>0.8</mn><mi>n</mi></msup><mo stretchy="true" form="postfix">)</mo></mrow><mi>u</mi><mrow><mo stretchy="true" form="prefix">[</mo><mi>n</mi><mo stretchy="true" form="postfix">]</mo></mrow></mrow><annotation encoding="application/x-tex">h[n]=(9\cdot0.9^n-8\cdot0.8^n)u[n]</annotation></semantics></math>
+      得
+      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="postfix">∥</mo><mi>H</mi><msubsup><mo stretchy="false" form="postfix">∥</mo><mn>2</mn><mn>2</mn></msubsup><mo>≈</mo><mn>89.808</mn></mrow><annotation encoding="application/x-tex">\|H\|_2^2\approx89.808</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="postfix">∥</mo><msub><mi>G</mi><mn>2</mn></msub><msubsup><mo stretchy="false" form="postfix">∥</mo><mn>2</mn><mn>2</mn></msubsup><mo>=</mo><mn>1</mn><mi>/</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><msup><mn>0.8</mn><mn>2</mn></msup><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">\|G_2\|_2^2=1/(1-0.8^2)</annotation></semantics></math>。直接型、总输入缩放和分节缩放的输出方差因子分别为
+      <span class="formula"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn><mo stretchy="false" form="postfix">∥</mo><mi>H</mi><msubsup><mo stretchy="false" form="postfix">∥</mo><mn>2</mn><mn>2</mn></msubsup><mo>,</mo><mspace width="2.0em"></mspace><mn>2</mn><mo stretchy="false" form="postfix">∥</mo><mi>H</mi><msubsup><mo stretchy="false" form="postfix">∥</mo><mn>2</mn><mn>2</mn></msubsup><mi>+</mi><mo stretchy="false" form="postfix">∥</mo><msub><mi>G</mi><mn>2</mn></msub><msubsup><mo stretchy="false" form="postfix">∥</mo><mn>2</mn><mn>2</mn></msubsup><mo>,</mo><mspace width="2.0em"></mspace><mn>2</mn><msubsup><mi>A</mi><mn>4</mn><mn>2</mn></msubsup><mo stretchy="false" form="postfix">∥</mo><mi>H</mi><msubsup><mo stretchy="false" form="postfix">∥</mo><mn>2</mn><mn>2</mn></msubsup><mo>+</mo><mn>2</mn><mo stretchy="false" form="postfix">∥</mo><msub><mi>G</mi><mn>2</mn></msub><msubsup><mo stretchy="false" form="postfix">∥</mo><mn>2</mn><mn>2</mn></msubsup><mi>.</mi></mrow><annotation encoding="application/x-tex">
+      3\|H\|_2^2,\qquad
+      2\|H\|_2^2+\|G_2\|_2^2,\qquad
+      2A_4^2\|H\|_2^2+2\|G_2\|_2^2.
+      </annotation></semantics></math></span> 代入约为
+      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>269.424</mn><mo>,</mo><mn>182.393</mn><mo>,</mo><mn>12.740</mn></mrow><annotation encoding="application/x-tex">269.424,182.393,12.740</annotation></semantics></math>。用表中
+      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msubsup><mi>y</mi><mo>max</mo><mn>2</mn></msubsup><annotation encoding="application/x-tex">y_{\max}^2</annotation></semantics></math>
+      分别除以输出方差；本模型下分节缩放信噪比最高，直接型最低。</p>
       </section>
       <section id="exercise-6-15" class="level3">
       <h3>【课后题】6.15 · 512 点定点 FFT 的最小字长</h3>
@@ -7573,11 +7765,26 @@
       <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mo form="prefix">−</mo><mn>1</mn><mo>,</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(-1,1)</annotation></semantics></math>，方差为
       <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><mn>3</mn></mrow><annotation encoding="application/x-tex">1/3</annotation></semantics></math>。</p>
       </blockquote>
-      <p>平均每个复输出的信号能量为
-      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>3</mn><mo>⋅</mo><mn>512</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">1/(3\cdot512)</annotation></semantics></math>。对每级标出实际舍入节点，把实、虚量化方差传到输出并相加，由比值大于
-      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mn>10</mn><mrow><mn>25</mn><mi>/</mi><mn>10</mn></mrow></msup><annotation encoding="application/x-tex">10^{25/10}</annotation></semantics></math>
-      反求小数位数。每级只在一次复运算末尾舍入时，前级误差经过一个后续归一化蝶形的方差因子为
-      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">1/2</annotation></semantics></math>；若各实乘都舍入，噪声源还需逐个计入。</p>
+      <p>512 点共有 9 级。各级合计乘
+      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><mn>512</mn></mrow><annotation encoding="application/x-tex">1/512</annotation></semantics></math>
+      后，由 Parseval 和输入方差
+      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><mn>3</mn></mrow><annotation encoding="application/x-tex">1/3</annotation></semantics></math>，平均每格信号能量为
+      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>3</mn><mo>⋅</mo><mn>512</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">1/(3\cdot512)</annotation></semantics></math>。</p>
+      <p>按<strong>每级每个复输出的实、虚部分别舍入一次</strong>的模型，单个复噪声的能量为
+      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mrow><mo stretchy="true" form="prefix">(</mo><msup><mi>Δ</mi><mn>2</mn></msup><mi>/</mi><mn>12</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">2(\Delta^2/12)</annotation></semantics></math>。一个后续蝶形的输出为两项（其中一项有单位模旋转）相加后除以
+      2，独立噪声方差变为原来的
+      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">1/2</annotation></semantics></math>。因此
+      9 级输出总噪声能量为
+      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">(</mo><msup><mi>Δ</mi><mn>2</mn></msup><mi>/</mi><mn>6</mn><mo stretchy="true" form="postfix">)</mo></mrow><msubsup><mo>∑</mo><mrow><mi>r</mi><mo>=</mo><mn>0</mn></mrow><mn>8</mn></msubsup><msup><mn>2</mn><mrow><mo form="prefix">−</mo><mi>r</mi></mrow></msup></mrow><annotation encoding="application/x-tex">(\Delta^2/6)\sum_{r=0}^8 2^{-r}</annotation></semantics></math>，信噪比为
+      <span class="formula"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mn>1</mn><mrow><mn>511</mn><msup><mi>Δ</mi><mn>2</mn></msup></mrow></mfrac><mo>=</mo><mfrac><msup><mn>2</mn><mrow><mn>2</mn><mi>b</mi></mrow></msup><mn>511</mn></mfrac><mo>,</mo><mspace width="2.0em"></mspace><mi>Δ</mi><mo>=</mo><msup><mn>2</mn><mrow><mo form="prefix">−</mo><mi>b</mi></mrow></msup><mi>.</mi></mrow><annotation encoding="application/x-tex">
+      \frac{1}{511\Delta^2}=\frac{2^{2b}}{511},\qquad \Delta=2^{-b}.
+      </annotation></semantics></math></span>
+      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>b</mi><mo>=</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">b=8</annotation></semantics></math>
+      时约 21.08
+      dB，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>b</mi><mo>=</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">b=9</annotation></semantics></math>
+      时约 27.10 dB，所以此模型下最少 <strong>9
+      个小数位</strong>，若字长包含符号位则为 10
+      位。输入缩放或旋转的每次实乘若另行舍入，还要将对应噪声源计入。</p>
       </section>
       <section id="exercise-6-16" class="level3">
       <h3>【课后题】6.16 · 耦合型实现的极点灵敏度与网格</h3>
@@ -7705,7 +7912,7 @@
       <tr>
       <td><a href="#chapter-1">1.1–1.20</a></td>
       <td><a href="#practice-1-1">序列与周期性</a>、<a
-      href="#practice-1-2">DTFT 的基本性质</a>、<a
+      href="#practice-1-2">DTFT 的换元、移位与 Parseval</a>、<a
       href="#practice-1-3">z 变换、逆变换与收敛域</a>、<a
       href="#practice-1-4">系统性质、卷积与递推</a></td>
       </tr>
@@ -7717,27 +7924,28 @@
       <tr>
       <td><a href="#chapter-3">3.1–3.31</a></td>
       <td><a href="#practice-3-1">周期延拓与 DFS</a>、<a
-      href="#practice-3-2">DFT 定义、调制与对称性</a>、<a
+      href="#practice-3-2">DFT 的格点、对称性与 Parseval</a>、<a
       href="#practice-3-3">频域采样、补零与截断</a>、<a
       href="#practice-3-4">FFT 的计算与频点构造</a>、<a
       href="#practice-3-5">卷积、相关与重叠保留</a></td>
       </tr>
       <tr>
       <td><a href="#chapter-4">4.1–4.17</a></td>
-      <td><a href="#practice-4-1">脉冲响应不变法的拓展</a>、<a
+      <td><a href="#practice-4-1">认识 IIR 与脉冲响应不变法</a>、<a
       href="#practice-4-2">频率映射与双线性设计</a>、<a
-      href="#practice-4-3">数字域的全通代换与频型转换</a></td>
+      href="#practice-4-3">由频带指标定阶与频型转换</a></td>
       </tr>
       <tr>
       <td><a href="#chapter-5">5.1–5.12</a></td>
-      <td><a href="#practice-5-1">窗函数法与线性相位奇偶性</a>、<a
+      <td><a href="#practice-5-1">FIR 判型、窗函数设计与互补</a>、<a
       href="#practice-5-2">频率采样法与圆周移位</a>、<a
       href="#practice-5-3">用误差指标选择窗长或优化方法</a></td>
       </tr>
       <tr>
       <td><a href="#chapter-6">6.1–6.19</a></td>
       <td><a href="#practice-6-1">从信号流图推导系统函数</a>、<a
-      href="#practice-6-2">直接、级联、并联与频率采样结构</a>、<a
+      href="#practice-6-2">直接、级联、并联与转置实现</a>、<a
+      href="#fir-drawing">线性相位 FIR 的四种折叠结构</a>、<a
       href="#practice-6-3">定点误差、溢出和系数量化</a></td>
       </tr>
       </tbody>
@@ -7983,6 +8191,23 @@
       的自变量等价于
       <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msubsup><mi>W</mi><mi>N</mi><mrow><mo form="prefix">−</mo><mi>k</mi></mrow></msubsup><annotation encoding="application/x-tex">W_N^{-k}</annotation></semantics></math>。</p>
       </section>
+      <section id="parseval-能量关系" class="level3">
+      <h3>Parseval 能量关系</h3>
+      <p>有限能量序列的 <a href="#parseval-dtft">DTFT</a>
+      对一个完整的频率周期取平方模积分。正变换无缩放时，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>N</mi><annotation encoding="application/x-tex">N</annotation></semantics></math>
+      点 <a href="#parseval-dft">DFT</a> 对
+      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>N</mi><annotation encoding="application/x-tex">N</annotation></semantics></math>
+      个频点取平方模求和。</p>
+      <p><span class="formula"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>E</mi><mrow><mi mathvariant="normal">D</mi><mi mathvariant="normal">T</mi><mi mathvariant="normal">F</mi><mi mathvariant="normal">T</mi></mrow></msub><mo>=</mo><munderover><mo>∑</mo><mrow><mi>n</mi><mo>=</mo><mo form="prefix">−</mo><mi>∞</mi></mrow><mo accent="false">∞</mo></munderover><msup><mrow><mo stretchy="true" form="prefix">|</mo><mi>x</mi><mrow><mo stretchy="true" form="prefix">[</mo><mi>n</mi><mo stretchy="true" form="postfix">]</mo></mrow><mo stretchy="true" form="postfix">|</mo></mrow><mn>2</mn></msup><mo>=</mo><mfrac><mn>1</mn><mrow><mn>2</mn><mi>π</mi></mrow></mfrac><msubsup><mo>∫</mo><mrow><mo form="prefix">−</mo><mi>π</mi></mrow><mi>π</mi></msubsup><msup><mrow><mo stretchy="true" form="prefix">|</mo><mi>X</mi><mrow><mo stretchy="true" form="prefix">(</mo><msup><mi>e</mi><mrow><mi>j</mi><mi>ω</mi></mrow></msup><mo stretchy="true" form="postfix">)</mo></mrow><mo stretchy="true" form="postfix">|</mo></mrow><mn>2</mn></msup><mspace width="0.167em"></mspace><mi>d</mi><mi>ω</mi><mo>,</mo><mspace width="2.0em"></mspace><msub><mi>E</mi><mrow><mi mathvariant="normal">D</mi><mi mathvariant="normal">F</mi><mi mathvariant="normal">T</mi></mrow></msub><mo>=</mo><munderover><mo>∑</mo><mrow><mi>n</mi><mo>=</mo><mn>0</mn></mrow><mrow><mi>N</mi><mo>−</mo><mn>1</mn></mrow></munderover><msup><mrow><mo stretchy="true" form="prefix">|</mo><mi>x</mi><mrow><mo stretchy="true" form="prefix">[</mo><mi>n</mi><mo stretchy="true" form="postfix">]</mo></mrow><mo stretchy="true" form="postfix">|</mo></mrow><mn>2</mn></msup><mo>=</mo><mfrac><mn>1</mn><mi>N</mi></mfrac><munderover><mo>∑</mo><mrow><mi>k</mi><mo>=</mo><mn>0</mn></mrow><mrow><mi>N</mi><mo>−</mo><mn>1</mn></mrow></munderover><msup><mrow><mo stretchy="true" form="prefix">|</mo><mi>X</mi><mrow><mo stretchy="true" form="prefix">[</mo><mi>k</mi><mo stretchy="true" form="postfix">]</mo></mrow><mo stretchy="true" form="postfix">|</mo></mrow><mn>2</mn></msup><mi>.</mi></mrow><annotation encoding="application/x-tex">
+      E_{\mathrm{DTFT}}=\sum_{n=-\infty}^{\infty}|x[n]|^2
+      =\frac1{2\pi}\int_{-\pi}^{\pi}|X(e^{j\omega})|^2\,d\omega,\qquad
+      E_{\mathrm{DFT}}=\sum_{n=0}^{N-1}|x[n]|^2=\frac1N\sum_{k=0}^{N-1}|X[k]|^2.
+      </annotation></semantics></math></span></p>
+      <p>若求
+      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>N</mi><annotation encoding="application/x-tex">N</annotation></semantics></math>
+      点数据的时域平均功率，在总能量上再除以
+      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>N</mi><annotation encoding="application/x-tex">N</annotation></semantics></math>。</p>
+      </section>
       <section id="单位圆采样与-fft-输入构造" class="level3">
       <h3>5. 单位圆采样与 FFT 输入构造</h3>
       <p><span class="formula"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>z</mi><mi>k</mi></msub><mo>=</mo><msup><mi>e</mi><mrow><mi>j</mi><mn>2</mn><mi>π</mi><mi>k</mi><mi>/</mi><mi>N</mi></mrow></msup><mo>,</mo><mspace width="2.0em"></mspace><mi>v</mi><mrow><mo stretchy="true" form="prefix">[</mo><mi>m</mi><mo stretchy="true" form="postfix">]</mo></mrow><mo>=</mo><munder><mo>∑</mo><mrow><mi>q</mi><mo>∈</mo><mi>ℤ</mi></mrow></munder><mi>x</mi><mrow><mo stretchy="true" form="prefix">[</mo><mi>m</mi><mo>+</mo><mi>q</mi><mi>N</mi><mo stretchy="true" form="postfix">]</mo></mrow><mo>,</mo><mspace width="1.0em"></mspace><mn>0</mn><mo>≤</mo><mi>m</mi><mo>&lt;</mo><mi>N</mi><mo>,</mo></mrow><annotation encoding="application/x-tex">
@@ -8002,7 +8227,9 @@
       \qquad s=\frac2T\frac{1-q}{1+q},
       \qquad \Omega=\frac2T\tan\frac{\omega}{2}.
       </annotation></semantics></math></span></p>
-      <p>左式是直接采样口径，幅度归一化版再乘
+      <p>左式采用直接采样口径。若用带
+      <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>T</mi><annotation encoding="application/x-tex">T</annotation></semantics></math>
+      的尺度约定，整个数字冲激响应再乘
       <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>T</mi><annotation encoding="application/x-tex">T</annotation></semantics></math>。后两式属于双线性变换。巴特沃思的
       3 dB 点归一化后，衰减为
       <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>10</mn><msub><mo>log</mo><mn>10</mn></msub><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>+</mo><msup><mi>r</mi><mrow><mn>2</mn><mi>N</mi></mrow></msup><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">10\log_{10}(1+r^{2N})</annotation></semantics></math>。</p>
