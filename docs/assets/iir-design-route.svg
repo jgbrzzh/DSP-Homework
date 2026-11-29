@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 342" role="img" aria-labelledby="caption"><title id="caption">IIR 数字设计三条路线</title>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#385975"/></marker></defs>
+<rect x="0" y="0" width="900" height="342" rx="9" fill="#ffffff" stroke="none" stroke-width="1.6"/>
+<rect x="22" y="16" width="271" height="76" rx="9" fill="#f1f7fa" stroke="#b0c4d2" stroke-width="1.6"/>
+<text x="157" y="48" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="700" fill="#23537d">已给模拟函数</text>
+<text x="157" y="74" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="18" font-weight="400" fill="#445b6d">脉冲响应不变法</text>
+<polyline points="157,93 157,114" fill="none" stroke="#385975" stroke-width="1.9" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="22" y="115" width="271" height="91" rx="9" fill="#e7f3ef" stroke="#b0c4d2" stroke-width="1.6"/>
+<text x="157" y="152" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="20" font-weight="400" fill="#0b665f">部分分式 → 逆拉氏</text>
+<text x="157" y="182" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="20" font-weight="400" fill="#0b665f">按 T 取样 → z 变换</text>
+<polyline points="157,207 157,241" fill="none" stroke="#385975" stroke-width="1.9" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="315" y="16" width="271" height="76" rx="9" fill="#f1f7fa" stroke="#b0c4d2" stroke-width="1.6"/>
+<text x="450" y="48" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="700" fill="#23537d">已给模拟函数</text>
+<text x="450" y="74" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="18" font-weight="400" fill="#445b6d">双线性变换法</text>
+<polyline points="450,93 450,114" fill="none" stroke="#385975" stroke-width="1.9" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="315" y="115" width="271" height="91" rx="9" fill="#e7f3ef" stroke="#b0c4d2" stroke-width="1.6"/>
+<text x="450" y="152" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="20" font-weight="400" fill="#0b665f">直接代换 s</text>
+<text x="450" y="182" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="20" font-weight="400" fill="#0b665f">通分 → 归一系数</text>
+<polyline points="450,207 450,241" fill="none" stroke="#385975" stroke-width="1.9" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="608" y="16" width="271" height="76" rx="9" fill="#f1f7fa" stroke="#b0c4d2" stroke-width="1.6"/>
+<text x="743" y="48" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="700" fill="#23537d">已给数字指标</text>
+<text x="743" y="74" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="18" font-weight="400" fill="#445b6d">由指标设计原型</text>
+<polyline points="743,93 743,114" fill="none" stroke="#385975" stroke-width="1.9" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="608" y="115" width="271" height="91" rx="9" fill="#e7f3ef" stroke="#b0c4d2" stroke-width="1.6"/>
+<text x="743" y="152" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="20" font-weight="400" fill="#0b665f">预畸变 → 选原型、定阶</text>
+<text x="743" y="182" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="20" font-weight="400" fill="#0b665f">双线性代换 → 归一</text>
+<polyline points="743,207 743,241" fill="none" stroke="#385975" stroke-width="1.9" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="22" y="242" width="857" height="79" rx="9" fill="#f1f7fa" stroke="#b0c4d2" stroke-width="1.6"/>
+<text x="450" y="276" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="700" fill="#23537d">验算 H(z)</text>
+<text x="450" y="306" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="20" font-weight="400" fill="#445b6d">检查极点在单位圆内，代入通带和阻带边界，按题意核对增益。</text>
+</svg>

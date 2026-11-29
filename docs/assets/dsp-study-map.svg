@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 442" role="img" aria-labelledby="caption"><title id="caption">数字信号处理复习主线与分支</title>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#385975"/></marker></defs>
+<rect x="0" y="0" width="900" height="442" rx="9" fill="#ffffff" stroke="none" stroke-width="1.6"/>
+<rect x="38" y="8" width="340" height="54" rx="9" fill="#f0f5fa" stroke="#b0c4d2" stroke-width="1.6"/>
+<text x="55" y="43" text-anchor="start" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="700" fill="#23537d">看懂信号与变换</text>
+<polyline points="202,62 202,78" fill="none" stroke="#385975" stroke-width="1.9" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="378,35 409,35" fill="none" stroke="#385975" stroke-width="1.9" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="410" y="8" width="462" height="54" rx="9" fill="#ffffff" stroke="#b0c4d2" stroke-width="1.6"/>
+<text x="427" y="43" text-anchor="start" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="400" fill="#1c354e">周期、移位、DTFT 能量、z 变换与 ROC</text>
+<rect x="38" y="80" width="340" height="54" rx="9" fill="#f0f5fa" stroke="#b0c4d2" stroke-width="1.6"/>
+<text x="55" y="115" text-anchor="start" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="700" fill="#23537d">把模拟信号变成样点</text>
+<polyline points="202,134 202,150" fill="none" stroke="#385975" stroke-width="1.9" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="378,107 409,107" fill="none" stroke="#385975" stroke-width="1.9" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="410" y="80" width="462" height="54" rx="9" fill="#ffffff" stroke="#b0c4d2" stroke-width="1.6"/>
+<text x="427" y="115" text-anchor="start" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="400" fill="#1c354e">采样率、混叠、抽取和插零</text>
+<rect x="38" y="152" width="340" height="54" rx="9" fill="#e7f3ef" stroke="#b0c4d2" stroke-width="1.6"/>
+<text x="55" y="187" text-anchor="start" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="700" fill="#0b665f">用 DFT 找频率与能量</text>
+<polyline points="202,206 202,222" fill="none" stroke="#385975" stroke-width="1.9" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="378,179 409,179" fill="none" stroke="#385975" stroke-width="1.9" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="410" y="152" width="462" height="54" rx="9" fill="#ffffff" stroke="#b0c4d2" stroke-width="1.6"/>
+<text x="427" y="187" text-anchor="start" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="400" fill="#1c354e">周期与 DFS、DFT 对称、Parseval、FFT</text>
+<rect x="38" y="224" width="340" height="54" rx="9" fill="#e7f3ef" stroke="#b0c4d2" stroke-width="1.6"/>
+<text x="55" y="259" text-anchor="start" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="700" fill="#0b665f">设计 IIR 滤波器</text>
+<polyline points="202,278 202,294" fill="none" stroke="#385975" stroke-width="1.9" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="378,251 409,251" fill="none" stroke="#385975" stroke-width="1.9" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="410" y="224" width="462" height="54" rx="9" fill="#ffffff" stroke="#b0c4d2" stroke-width="1.6"/>
+<text x="427" y="259" text-anchor="start" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="400" fill="#1c354e">冲激响应不变、双线性、定阶和频型转换</text>
+<rect x="38" y="296" width="340" height="54" rx="9" fill="#e7f3ef" stroke="#b0c4d2" stroke-width="1.6"/>
+<text x="55" y="331" text-anchor="start" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="700" fill="#0b665f">设计 FIR 滤波器</text>
+<polyline points="202,350 202,366" fill="none" stroke="#385975" stroke-width="1.9" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="378,323 409,323" fill="none" stroke="#385975" stroke-width="1.9" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="410" y="296" width="462" height="54" rx="9" fill="#ffffff" stroke="#b0c4d2" stroke-width="1.6"/>
+<text x="427" y="331" text-anchor="start" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="400" fill="#1c354e">线性相位、窗函数、频率采样与误差</text>
+<rect x="38" y="368" width="340" height="54" rx="9" fill="#e7f3ef" stroke="#b0c4d2" stroke-width="1.6"/>
+<text x="55" y="403" text-anchor="start" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="700" fill="#0b665f">把系统画成可实现的结构</text>
+<polyline points="378,395 409,395" fill="none" stroke="#385975" stroke-width="1.9" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="410" y="368" width="462" height="54" rx="9" fill="#ffffff" stroke="#b0c4d2" stroke-width="1.6"/>
+<text x="427" y="403" text-anchor="start" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="400" fill="#1c354e">流图、直接型与级联、线性相位折叠</text>
+</svg>
