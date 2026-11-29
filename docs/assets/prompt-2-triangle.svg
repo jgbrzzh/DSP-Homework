@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 190" role="img" aria-labelledby="caption"><title id="caption">题图 2.5 的输入三角谱</title>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#385975"/></marker></defs>
+<rect x="0" y="0" width="680" height="190" rx="9" fill="#ffffff" stroke="none" stroke-width="1.6"/>
+<polyline points="62,143 633,143" fill="none" stroke="#385975" stroke-width="1.9" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="342.0,145 342.0,34" fill="none" stroke="#385975" stroke-width="1.9" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="647" y="148" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="18" font-weight="400" fill="#1c354e">ω</text>
+<text x="342.0" y="22" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="18" font-weight="400" fill="#1c354e">X(eʲω)</text>
+<polyline points="72.0,143 252.00000000000003,143 342.0,56 432.0,143 612.0,143" fill="none" stroke="#385975" stroke-width="1.9" stroke-linejoin="round"/>
+<polyline points="252.00000000000003,141 252.00000000000003,147" fill="none" stroke="#385975" stroke-width="1.9" stroke-linejoin="round"/>
+<text x="252.00000000000003" y="169" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="400" fill="#1c354e">−π/3</text>
+<polyline points="342.0,141 342.0,147" fill="none" stroke="#385975" stroke-width="1.9" stroke-linejoin="round"/>
+<text x="342.0" y="169" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="400" fill="#1c354e">0</text>
+<polyline points="432.0,141 432.0,147" fill="none" stroke="#385975" stroke-width="1.9" stroke-linejoin="round"/>
+<text x="432.0" y="169" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="400" fill="#1c354e">π/3</text>
+<text x="327.0" y="57" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="400" fill="#1c354e">1</text>
+</svg>

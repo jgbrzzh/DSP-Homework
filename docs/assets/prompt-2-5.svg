@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 190" role="img" aria-labelledby="caption"><title id="caption">题图 2.2 的带通频谱</title>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#385975"/></marker></defs>
+<rect x="0" y="0" width="680" height="190" rx="9" fill="#ffffff" stroke="none" stroke-width="1.6"/>
+<polyline points="62,143 633,143" fill="none" stroke="#385975" stroke-width="1.9" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="342.0,145 342.0,34" fill="none" stroke="#385975" stroke-width="1.9" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="647" y="148" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="18" font-weight="400" fill="#1c354e">f/Hz</text>
+<text x="342.0" y="22" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="18" font-weight="400" fill="#1c354e">Xₐ(f)</text>
+<polyline points="154.5,143 177.0,71.66000000000001 248.25,143" fill="none" stroke="#385975" stroke-width="1.9" stroke-linejoin="round"/>
+<polyline points="435.75,143 507.0,71.66000000000001 529.5,143" fill="none" stroke="#385975" stroke-width="1.9" stroke-linejoin="round"/>
+<polyline points="154.5,141 154.5,147" fill="none" stroke="#385975" stroke-width="1.9" stroke-linejoin="round"/>
+<text x="154.5" y="169" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="400" fill="#1c354e">−50</text>
+<polyline points="248.25,141 248.25,147" fill="none" stroke="#385975" stroke-width="1.9" stroke-linejoin="round"/>
+<text x="248.25" y="169" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="400" fill="#1c354e">−25</text>
+<polyline points="342.0,141 342.0,147" fill="none" stroke="#385975" stroke-width="1.9" stroke-linejoin="round"/>
+<text x="342.0" y="169" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="400" fill="#1c354e">0</text>
+<polyline points="435.75,141 435.75,147" fill="none" stroke="#385975" stroke-width="1.9" stroke-linejoin="round"/>
+<text x="435.75" y="169" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="400" fill="#1c354e">25</text>
+<polyline points="529.5,141 529.5,147" fill="none" stroke="#385975" stroke-width="1.9" stroke-linejoin="round"/>
+<text x="529.5" y="169" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="400" fill="#1c354e">50</text>
+</svg>

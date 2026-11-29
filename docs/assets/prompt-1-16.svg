@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 180" role="img" aria-labelledby="caption"><title id="caption">题图 1.2</title>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#385975"/></marker></defs>
+<rect x="0" y="0" width="720" height="180" rx="9" fill="#ffffff" stroke="none" stroke-width="1.6"/>
+<polyline points="62,63 209.0,63.0" fill="none" stroke="#385975" stroke-width="1.9" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="215,63 374.0,63.0" fill="none" stroke="#385975" stroke-width="1.9" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="289.5" y="37.0" width="16" height="18" rx="2" fill="#ffffff" stroke="none" stroke-width="1.6"/>
+<text x="297.5" y="53.0" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="700" fill="#0b665f">q</text>
+<polyline points="380,63 512.0,63.0" fill="none" stroke="#385975" stroke-width="1.9" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="518,63 644.0,63.0" fill="none" stroke="#385975" stroke-width="1.9" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="215,63 215,24 518,24 518.0,57.0" fill="none" stroke="#385975" stroke-width="1.9" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="380,63 380.0,147.0" fill="none" stroke="#385975" stroke-width="1.9" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="380,153 221.0,153.0" fill="none" stroke="#385975" stroke-width="1.9" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="281.5" y="127.0" width="32" height="18" rx="2" fill="#ffffff" stroke="none" stroke-width="1.6"/>
+<text x="297.5" y="143.0" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="700" fill="#0b665f">1/2</text>
+<polyline points="215,153 215.0,69.0" fill="none" stroke="#385975" stroke-width="1.9" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<circle cx="62" cy="63" r="4" fill="#23537d" stroke="none" stroke-width="1.7"/>
+<circle cx="215" cy="63" r="4" fill="#23537d" stroke="none" stroke-width="1.7"/>
+<circle cx="380" cy="63" r="4" fill="#23537d" stroke="none" stroke-width="1.7"/>
+<circle cx="518" cy="63" r="4" fill="#23537d" stroke="none" stroke-width="1.7"/>
+<circle cx="650" cy="63" r="4" fill="#23537d" stroke="none" stroke-width="1.7"/>
+<circle cx="380" cy="153" r="4" fill="#23537d" stroke="none" stroke-width="1.7"/>
+<circle cx="215" cy="153" r="4" fill="#23537d" stroke="none" stroke-width="1.7"/>
+<text x="62" y="42" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="700" fill="#1c354e">x[n]</text>
+<text x="650" y="42" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="700" fill="#1c354e">y[n]</text>
+</svg>

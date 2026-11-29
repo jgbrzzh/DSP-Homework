@@ -39,6 +39,17 @@ main h2 { font-size: 1.35rem; margin-top: 2.25rem; }
 main h3 { font-size: 1.11rem; margin-top: 1.65rem; }
 blockquote { border-left: 4px solid #44958d; background: var(--surface); margin: 1rem 0; padding: .5rem 1rem; }
 blockquote p { margin: .2rem 0; }
+.question {
+  margin: .85rem 0 1rem;
+  padding: .65rem .95rem;
+  border: 1px solid #a9c2d2;
+  border-radius: 5px;
+  background: #f6f9fc;
+}
+.question > p { margin: .28rem 0; }
+.question > p:first-child { color: var(--ink); }
+.question figure { margin: .35rem 0 .15rem; }
+.question figure img { max-width: 44rem; margin: auto; }
 figure { margin: 1.5rem 0; }
 figure img { display: block; width: 100%; height: auto; }
 figcaption { font-size: .88rem; text-align: center; color: #455e6c; }

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 190" role="img" aria-labelledby="caption"><title id="caption">题图 3.1 的离散样点</title>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#385975"/></marker></defs>
+<rect x="0" y="0" width="680" height="190" rx="9" fill="#ffffff" stroke="none" stroke-width="1.6"/>
+<polyline points="62,143 633,143" fill="none" stroke="#385975" stroke-width="1.9" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="130.8118811881188,145 130.8118811881188,34" fill="none" stroke="#385975" stroke-width="1.9" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="647" y="148" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="18" font-weight="400" fill="#1c354e">n</text>
+<text x="130.8118811881188" y="22" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="18" font-weight="400" fill="#1c354e">x[n]</text>
+<polyline points="130.8118811881188,143 130.8118811881188,103.85" fill="none" stroke="#385975" stroke-width="1.9" stroke-linejoin="round"/>
+<circle cx="130.8118811881188" cy="103.85" r="4" fill="#23537d" stroke="none" stroke-width="1.7"/>
+<polyline points="237.74257425742576,143 237.74257425742576,82.1" fill="none" stroke="#385975" stroke-width="1.9" stroke-linejoin="round"/>
+<circle cx="237.74257425742576" cy="82.1" r="4" fill="#23537d" stroke="none" stroke-width="1.7"/>
+<polyline points="344.6732673267327,143 344.6732673267327,59.480000000000004" fill="none" stroke="#385975" stroke-width="1.9" stroke-linejoin="round"/>
+<circle cx="344.6732673267327" cy="59.480000000000004" r="4" fill="#23537d" stroke="none" stroke-width="1.7"/>
+<polyline points="451.6039603960396,143 451.6039603960396,103.85" fill="none" stroke="#385975" stroke-width="1.9" stroke-linejoin="round"/>
+<circle cx="451.6039603960396" cy="103.85" r="4" fill="#23537d" stroke="none" stroke-width="1.7"/>
+<polyline points="130.8118811881188,141 130.8118811881188,147" fill="none" stroke="#385975" stroke-width="1.9" stroke-linejoin="round"/>
+<text x="130.8118811881188" y="169" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="400" fill="#1c354e">0</text>
+<polyline points="237.74257425742576,141 237.74257425742576,147" fill="none" stroke="#385975" stroke-width="1.9" stroke-linejoin="round"/>
+<text x="237.74257425742576" y="169" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="400" fill="#1c354e">1</text>
+<polyline points="344.6732673267327,141 344.6732673267327,147" fill="none" stroke="#385975" stroke-width="1.9" stroke-linejoin="round"/>
+<text x="344.6732673267327" y="169" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="400" fill="#1c354e">2</text>
+<polyline points="451.6039603960396,141 451.6039603960396,147" fill="none" stroke="#385975" stroke-width="1.9" stroke-linejoin="round"/>
+<text x="451.6039603960396" y="169" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="400" fill="#1c354e">3</text>
+</svg>

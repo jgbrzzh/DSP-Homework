@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 180" role="img" aria-labelledby="caption"><title id="caption">题图 5.2 的八点抽头示意</title>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#385975"/></marker></defs>
+<rect x="0" y="0" width="720" height="180" rx="9" fill="#ffffff" stroke="none" stroke-width="1.6"/>
+<polyline points="57,131 307,131" fill="none" stroke="#385975" stroke-width="1.9" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="62,135 62,34" fill="none" stroke="#385975" stroke-width="1.9" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="62" y="20" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="400" fill="#1c354e">h₁[n]</text>
+<polyline points="62,131 62,112" fill="none" stroke="#385975" stroke-width="1.9" stroke-linejoin="round"/>
+<circle cx="62" cy="112" r="3" fill="#23537d" stroke="none" stroke-width="1.7"/>
+<text x="62" y="152" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="13" font-weight="400" fill="#1c354e">0</text>
+<polyline points="91,131 91,93" fill="none" stroke="#385975" stroke-width="1.9" stroke-linejoin="round"/>
+<circle cx="91" cy="93" r="3" fill="#23537d" stroke="none" stroke-width="1.7"/>
+<text x="91" y="152" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="13" font-weight="400" fill="#1c354e">1</text>
+<polyline points="120,131 120,74" fill="none" stroke="#385975" stroke-width="1.9" stroke-linejoin="round"/>
+<circle cx="120" cy="74" r="3" fill="#23537d" stroke="none" stroke-width="1.7"/>
+<text x="120" y="152" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="13" font-weight="400" fill="#1c354e">2</text>
+<polyline points="149,131 149,55" fill="none" stroke="#385975" stroke-width="1.9" stroke-linejoin="round"/>
+<circle cx="149" cy="55" r="3" fill="#23537d" stroke="none" stroke-width="1.7"/>
+<text x="149" y="152" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="13" font-weight="400" fill="#1c354e">3</text>
+<polyline points="178,131 178,55" fill="none" stroke="#385975" stroke-width="1.9" stroke-linejoin="round"/>
+<circle cx="178" cy="55" r="3" fill="#23537d" stroke="none" stroke-width="1.7"/>
+<text x="178" y="152" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="13" font-weight="400" fill="#1c354e">4</text>
+<polyline points="207,131 207,74" fill="none" stroke="#385975" stroke-width="1.9" stroke-linejoin="round"/>
+<circle cx="207" cy="74" r="3" fill="#23537d" stroke="none" stroke-width="1.7"/>
+<text x="207" y="152" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="13" font-weight="400" fill="#1c354e">5</text>
+<polyline points="236,131 236,93" fill="none" stroke="#385975" stroke-width="1.9" stroke-linejoin="round"/>
+<circle cx="236" cy="93" r="3" fill="#23537d" stroke="none" stroke-width="1.7"/>
+<text x="236" y="152" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="13" font-weight="400" fill="#1c354e">6</text>
+<polyline points="265,131 265,112" fill="none" stroke="#385975" stroke-width="1.9" stroke-linejoin="round"/>
+<circle cx="265" cy="112" r="3" fill="#23537d" stroke="none" stroke-width="1.7"/>
+<text x="265" y="152" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="13" font-weight="400" fill="#1c354e">7</text>
+<text x="320" y="136" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="400" fill="#1c354e">n</text>
+<polyline points="417,131 667,131" fill="none" stroke="#385975" stroke-width="1.9" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="422,135 422,34" fill="none" stroke="#385975" stroke-width="1.9" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="422" y="20" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="400" fill="#1c354e">h₂[n]</text>
+<polyline points="422,131 422,55" fill="none" stroke="#385975" stroke-width="1.9" stroke-linejoin="round"/>
+<circle cx="422" cy="55" r="3" fill="#23537d" stroke="none" stroke-width="1.7"/>
+<text x="422" y="152" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="13" font-weight="400" fill="#1c354e">0</text>
+<polyline points="451,131 451,74" fill="none" stroke="#385975" stroke-width="1.9" stroke-linejoin="round"/>
+<circle cx="451" cy="74" r="3" fill="#23537d" stroke="none" stroke-width="1.7"/>
+<text x="451" y="152" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="13" font-weight="400" fill="#1c354e">1</text>
+<polyline points="480,131 480,93" fill="none" stroke="#385975" stroke-width="1.9" stroke-linejoin="round"/>
+<circle cx="480" cy="93" r="3" fill="#23537d" stroke="none" stroke-width="1.7"/>
+<text x="480" y="152" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="13" font-weight="400" fill="#1c354e">2</text>
+<polyline points="509,131 509,112" fill="none" stroke="#385975" stroke-width="1.9" stroke-linejoin="round"/>
+<circle cx="509" cy="112" r="3" fill="#23537d" stroke="none" stroke-width="1.7"/>
+<text x="509" y="152" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="13" font-weight="400" fill="#1c354e">3</text>
+<polyline points="538,131 538,112" fill="none" stroke="#385975" stroke-width="1.9" stroke-linejoin="round"/>
+<circle cx="538" cy="112" r="3" fill="#23537d" stroke="none" stroke-width="1.7"/>
+<text x="538" y="152" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="13" font-weight="400" fill="#1c354e">4</text>
+<polyline points="567,131 567,93" fill="none" stroke="#385975" stroke-width="1.9" stroke-linejoin="round"/>
+<circle cx="567" cy="93" r="3" fill="#23537d" stroke="none" stroke-width="1.7"/>
+<text x="567" y="152" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="13" font-weight="400" fill="#1c354e">5</text>
+<polyline points="596,131 596,74" fill="none" stroke="#385975" stroke-width="1.9" stroke-linejoin="round"/>
+<circle cx="596" cy="74" r="3" fill="#23537d" stroke="none" stroke-width="1.7"/>
+<text x="596" y="152" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="13" font-weight="400" fill="#1c354e">6</text>
+<polyline points="625,131 625,55" fill="none" stroke="#385975" stroke-width="1.9" stroke-linejoin="round"/>
+<circle cx="625" cy="55" r="3" fill="#23537d" stroke="none" stroke-width="1.7"/>
+<text x="625" y="152" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="13" font-weight="400" fill="#1c354e">7</text>
+<text x="680" y="136" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="400" fill="#1c354e">n</text>
+</svg>
