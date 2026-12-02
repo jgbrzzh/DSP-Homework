@@ -13,6 +13,7 @@ CHAPTERS = [
     ("chapter-5", "06 第五章 FIR滤波器设计.md"),
     ("chapter-6", "07 第六章 数字滤波器结构.md"),
     ("reference", "04 题型与公式速查.md"),
+    ("variants", "09 同型变式练习.md"),
     ("solution-flows", "08 解题流程总表.md"),
 ]
 
