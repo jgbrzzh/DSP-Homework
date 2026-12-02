@@ -5,13 +5,69 @@
 
 ## 本章学习路线 {#本章题型路线-2}
 
-| 支线 | 跟着做 | 教材课后题 |
+按支线找考点，再点题号打开原题和解答。
+
+::: {.chapter-question-index}
+
+### [周期延拓与 DFS](#practice-3-1)
+
+| 题号与来源 | 具体考点 | 下手方法 |
 |---|---|---|
-| [周期延拓与 DFS](#practice-3-1) | [3.1](#作业3.1同一周期序列改按-2n-周期计算-dfs)、[3.8](#作业3.8周期输入通过-lti-系统后的输出) | [3.2](#exercise-3-2)、[3.3](#exercise-3-3)、[3.4](#exercise-3-4)、[3.5](#exercise-3-5) |
-| [DFT 的格点、对称性与 Parseval](#practice-3-2) | [第 6 题](#期末原题第-6-题-实序列-dft-的共轭对称)、[3.11](#作业3.11证明实圆周偶奇序列的-dft-对称性) | [3.6](#exercise-3-6)、[3.7](#exercise-3-7)、[3.12](#exercise-3-12)、[3.15](#exercise-3-15)、[3.17](#exercise-3-17) |
-| [频域采样、补零与截断](#practice-3-3) | [第 11 题](#期末原题第-11-题-采样与-dft-选点)、[3.14](#作业3.14时域插零后做-rn-点-dft) | [3.13](#exercise-3-13)、[3.16](#exercise-3-16)、[3.24](#exercise-3-24) |
-| [FFT 的计算与频点构造](#practice-3-4) | [3.25](#作业3.25用一次-n-点-fft-求单位圆-n-个样值) | [3.20](#exercise-3-20)、[3.21](#exercise-3-21)、[3.22](#exercise-3-22)、[3.23](#exercise-3-23)、[3.29](#exercise-3-29)、[3.30](#exercise-3-30)、[3.31](#exercise-3-31) |
-| [卷积、相关与重叠保留](#practice-3-5) | 见右侧课后题 | [3.9](#exercise-3-9)、[3.10](#exercise-3-10)、[3.18](#exercise-3-18)、[3.19](#exercise-3-19)、[3.26](#exercise-3-26)、[3.27](#exercise-3-27)、[3.28](#exercise-3-28) |
+| [3.1](#作业3.1同一周期序列改按-2n-周期计算-dfs)<br><span class="question-index-source">指定作业</span> | 将 DFS 的计算周期从 N 点改成 2N 点 | 拆成两段同样的时域样本，分别判断新频率下标为奇数或偶数。 |
+| [3.8](#作业3.8周期输入通过-lti-系统后的输出)<br><span class="question-index-source">指定作业</span> | LTI 对周期输入的逐谱线响应；指数符号约定 | 从逆 DFS 写出各复指数，用一拍延时核对 H 应取哪一侧频点。 |
+| [3.2](#exercise-3-2)<br><span class="question-index-source">课后题</span> | 移位、反折后按 4 点周期延拓 | 先对照原图写模 4 的取样顺序，再把一个周期复制出去。 |
+| [3.3](#exercise-3-3)<br><span class="question-index-source">课后题</span> | 八点周期延拓的矩形序列与 DFS | 只在一个周期内对三个非零样点求和，再标直流和周期谱线。 |
+| [3.4](#exercise-3-4)<br><span class="question-index-source">课后题</span> | 周期卷积与 DFS 相乘的对应关系 | 找两个序列的共同周期，先看恒定序列是否让卷积只剩一个周期内的总和。 |
+| [3.5](#exercise-3-5)<br><span class="question-index-source">课后题</span> | 不同周期的序列相加及公共 DFS 格点 | 先取公共周期，再找两套频率格点在长周期里各落在哪里、重合时怎样相加。 |
+
+### [DFT 的格点、对称性与 Parseval](#practice-3-2)
+
+| 题号与来源 | 具体考点 | 下手方法 |
+|---|---|---|
+| [第 6 题](#期末原题第-6-题-实序列-dft-的共轭对称)<br><span class="question-index-source">期末原题</span> | 实序列 DFT 的共轭成对和奈奎斯特格点 | 把频率下标换成 N−k，再利用实输入取共轭，单独查偶长的中点。 |
+| [3.11](#作业3.11证明实圆周偶奇序列的-dft-对称性)<br><span class="question-index-source">指定作业</span> | 实序列的圆周偶奇性如何决定 DFT 的实虚部 | 将模 N 反折与实序列的共轭对称合用，并单独检查不移动的下标。 |
+| [3.6](#exercise-3-6)<br><span class="question-index-source">课后题</span> | 移位冲激、指数段、斜坡段的 N 点 DFT | 冲激直接取单项，后两种从有限几何和出发，单独处理分母为零的格点。 |
+| [3.7](#exercise-3-7)<br><span class="question-index-source">课后题</span> | 连续做两次 DFT 后的反折与比例 | 展开双重求和，用复指数正交性筛掉下标不匹配的项。 |
+| [3.12](#exercise-3-12)<br><span class="question-index-source">课后题</span> | 乘余弦、乘正弦引起 DFT 双边移频 | 把三角函数拆成两个复指数，所有平移后的下标都按 N 取模。 |
+| [3.15](#exercise-3-15)<br><span class="question-index-source">课后题</span> | 一个复数 DFT 拆成两个实序列的频谱 | 先作频域共轭反折，加减分离两路，别把复数谱的实、虚部直接当两路谱。 |
+| [3.17](#exercise-3-17)<br><span class="question-index-source">课后题</span> | 交替乘号、首尾反排对 DFT 的不同影响 | 先判断半周期移频是否落在整数格点。首尾反排还包含提前一拍的相位。 |
+
+### [频域采样、补零与截断](#practice-3-3)
+
+| 题号与来源 | 具体考点 | 下手方法 |
+|---|---|---|
+| [第 11 题](#期末原题第-11-题-采样与-dft-选点)<br><span class="question-index-source">期末原题</span> | 采样混叠、DFT 谱泄漏与最小整周期记录长度 | 先按最高 Hz 定采样率，再要求两条数字谱线都落在整数 DFT 格点。 |
+| [3.14](#作业3.14时域插零后做-rn-点-dft)<br><span class="question-index-source">指定作业</span> | 点间插零后新 DFT 重复原 DFT | 只对新序列的非零下标求和，再按旧 DFT 长度解释新频率下标。 |
+| [3.13](#exercise-3-13)<br><span class="question-index-source">课后题</span> | 尾部补零与 DFT 频率栅格加密 | 比较前后两套频率栅格，找出重合点和新插出的频率点。 |
+| [3.16](#exercise-3-16)<br><span class="question-index-source">课后题</span> | 单位圆等距采样再 IDFT 的时域折回 | 把同余的指数尾项相加，用几何级数算折回后的首尾值。 |
+| [3.24](#exercise-3-24)<br><span class="question-index-source">课后题</span> | 截断矩形序列的 z 平面零点与谱峰主瓣 | 把有限几何和分子分母约分，再由单位圆零点判断主瓣宽度。 |
+
+### [FFT 的计算与频点构造](#practice-3-4)
+
+| 题号与来源 | 具体考点 | 下手方法 |
+|---|---|---|
+| [3.25](#作业3.25用一次-n-点-fft-求单位圆-n-个样值)<br><span class="question-index-source">指定作业</span> | 一次 N 点 FFT 求 M 点序列指定单位圆样点 | 把下标按模 N 分组；原序列超长时相加，短于 FFT 时尾部补零。 |
+| [3.20](#exercise-3-20)<br><span class="question-index-source">课后题</span> | 基二 FFT 与直接 DFT 的复乘、复加和耗时 | 分别数每种算法的操作次数，乘以对应时长并统一单位。 |
+| [3.21](#exercise-3-21)<br><span class="question-index-source">课后题</span> | 16 点基二 DIT、DIF 的蝶形和倒位序 | 先画一级蝶形检查旋转因子位置，再排四级及输入输出顺序。 |
+| [3.22](#exercise-3-22)<br><span class="question-index-source">课后题</span> | 16 点基四分解、四点蝶形、四进制倒序 | 将输入和频率下标都写成两位四进制，数清两级蝶形的连接。 |
+| [3.23](#exercise-3-23)<br><span class="question-index-source">课后题</span> | 15 点混合基 FFT 的 3×5 分解与中间旋转 | 拆开时间及频率下标，排好两组短 DFT 的先后和回填位置。 |
+| [3.29](#exercise-3-29)<br><span class="question-index-source">课后题</span> | 二维冲激在二维 DFT 中的谱值 | 写出双重求和，定位唯一非零的输入索引。 |
+| [3.30](#exercise-3-30)<br><span class="question-index-source">课后题</span> | 起点非零、半径任意时的 z 平面等距采样 | 把半径和起角并入输入，折叠后做 FFT，再乘与原起点有关的相位和尺度。 |
+| [3.31](#exercise-3-31)<br><span class="question-index-source">课后题</span> | 一次 N 点 IDFT 恢复 2N 点实序列 | 先用相隔 N 的谱线分离偶序和奇序，再用复数打包一次反变换。 |
+
+### [卷积、相关与重叠保留](#practice-3-5)
+
+| 题号与来源 | 具体考点 | 下手方法 |
+|---|---|---|
+| [3.9](#exercise-3-9)<br><span class="question-index-source">课后题</span> | 两个矩形段的线性卷积及重叠区作图 | 先画两只同宽矩形卷积的三角形，再对齐相减并保留后段。 |
+| [3.10](#exercise-3-10)<br><span class="question-index-source">课后题</span> | 有限长正弦和余弦的三种线性卷积 | 直接法用有效重叠长度做积化和差；DFT 法要先按线性卷积长度补零。 |
+| [3.18](#exercise-3-18)<br><span class="question-index-source">课后题</span> | 判断 20 点循环卷积中哪些点等于线性卷积 | 先写最长非零下标，再看越过 20 的尾项折回了哪些位置。 |
+| [3.19](#exercise-3-19)<br><span class="question-index-source">课后题</span> | 比较周期、循环、线性卷积及最短 DFT 长度 | 先找实际非零长度，不用数组尾零个数代替；再用线性结果检查折回。 |
+| [3.26](#exercise-3-26)<br><span class="question-index-source">课后题</span> | 线性相关与循环相关的求和范围 | 先写相关的时移方向与共轭，再分别处理端点截断和圆周回绕。 |
+| [3.27](#exercise-3-27)<br><span class="question-index-source">课后题</span> | 重叠保留法的历史样本、步长和有效区间 | 把滤波器的记忆长度与实际输入段长对应起来；FFT 补零部分不算真实输入。 |
+| [3.28](#exercise-3-28)<br><span class="question-index-source">课后题</span> | 由 FFT、IDFT 与复乘耗时估实时采样率 | 先求每块新样本数，区分滤波器预计算、单路和共用处理器的双路。 |
+
+:::
 
 ## 周期延拓与 DFS {#practice-3-1}
 

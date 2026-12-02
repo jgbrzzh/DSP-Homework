@@ -61,6 +61,12 @@ math { font-family: "Cambria Math", "STIX Two Math", "Noto Sans Math", math; }
 table { width: 100%; border-collapse: collapse; margin: 1rem 0; font-size: .9rem; }
 td, th { padding: .48rem .55rem; border: 1px solid var(--line); vertical-align: top; }
 th { background: #e9f2f2; color: var(--ink); text-align: left; }
+.chapter-question-index table { table-layout: fixed; }
+.chapter-question-index col:first-child { width: 18% !important; }
+.chapter-question-index col:nth-child(2) { width: 36% !important; }
+.chapter-question-index col:nth-child(3) { width: 46% !important; }
+.chapter-question-index td { overflow-wrap: anywhere; }
+.question-index-source { color: #455e6c; font-size: .83em; }
 hr { border: 0; border-top: 1px solid var(--line); }
 footer { text-align: center; padding: 1rem 0 2rem; }
 @media (max-width: 760px) {
@@ -68,12 +74,43 @@ footer { text-align: center; padding: 1rem 0 2rem; }
   .layout aside { position: static; }
   .contents { max-height: 18rem; margin-bottom: 1.75rem; }
   table { display: block; overflow-x: auto; }
+  .chapter-question-index table { display: table; }
+  .chapter-question-index td,
+  .chapter-question-index th { padding: .35rem .32rem; }
   mjx-container[jax="SVG"]:not([display="true"]) {
     display: inline-block;
     max-width: 100%;
     overflow-x: auto;
     vertical-align: middle;
   }
+}
+@media (max-width: 520px) {
+  .chapter-question-index table,
+  .chapter-question-index tbody { display: block; }
+  .chapter-question-index thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+  .chapter-question-index tr {
+    display: grid;
+    grid-template-columns: minmax(4.4rem, 22%) minmax(0, 1fr);
+    border: 1px solid var(--line);
+  }
+  .chapter-question-index tr + tr { border-top: 0; }
+  .chapter-question-index td { border: 0; padding: .28rem .5rem; }
+  .chapter-question-index td:first-child {
+    grid-row: 1 / span 2;
+    border-right: 1px solid var(--line);
+  }
+  .chapter-question-index td:nth-child(2),
+  .chapter-question-index td:nth-child(3) { grid-column: 2; }
+  .chapter-question-index td:nth-child(2)::before,
+  .chapter-question-index td:nth-child(3)::before { color: var(--ink); font-weight: 650; }
+  .chapter-question-index td:nth-child(2)::before { content: "考点 "; }
+  .chapter-question-index td:nth-child(3)::before { content: "下手 "; }
 }
 @media (max-width: 360px) {
   math[display="inline"] { display: inline-block; max-width: 100%; overflow-x: auto; vertical-align: middle; }
